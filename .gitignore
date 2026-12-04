@@ -1,0 +1,13 @@
+data/
+*.npy
+*.joblib
+*.pt
+__pycache__/
+outputs/*
+!outputs/results/
+*.log
+*.zip
+*.bak
+*.backup*
+*.before_*
+*.contaminated.json
