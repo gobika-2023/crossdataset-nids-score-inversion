@@ -1,0 +1,1946 @@
+[
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "domain",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.5557937766714263,
+  "actual_share": 0.49227333333333334
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.5139011120149453,
+  "actual_share": 0.49227333333333334
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "coral",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.5235530892569915,
+  "actual_share": 0.49227333333333334
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.5603547756889221,
+  "actual_share": 0.49227333333333334
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.6909085396188684,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.4870944537737149,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.5630908356756978,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.5220348920181108,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.5545543210597121,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.5151699466244597,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.5233502870170791,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.5616993871345927,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "domain",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.6147181679268872,
+  "actual_share": 0.49421333333333334
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.5195631176727694,
+  "actual_share": 0.49421333333333334
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "coral",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.5234589812143358,
+  "actual_share": 0.49421333333333334
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.565203065969765,
+  "actual_share": 0.49421333333333334
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.6692891042587137,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.4592104575403156,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.5563010650090973,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.5356926275298606,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.615981829737105,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.5199325243204077,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.5234923068254158,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.5662235519468092,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "domain",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.5995289194632598,
+  "actual_share": 0.49422666666666665
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.567686141732288,
+  "actual_share": 0.49422666666666665
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "coral",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.5040788025538308,
+  "actual_share": 0.49422666666666665
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.5459087574742132,
+  "actual_share": 0.49422666666666665
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.6647259194959525,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.5274450122305199,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.5362427399624968,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.5218866852840679,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.5962079176989312,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.5676658487211063,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.5060856092824969,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.5460896776995848,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "domain",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.8018350827670038,
+  "actual_share": 0.19774
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.5794220053701722,
+  "actual_share": 0.19774
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "coral",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.5907531430232156,
+  "actual_share": 0.19774
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.6114264895897777,
+  "actual_share": 0.19774
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.8140901209690417,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.5672297433629132,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.6166951831361087,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.5996607464108321,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.7594568756438623,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.6033835759043176,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.5510062370888766,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.6542822331972882,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "domain",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.751872030613849,
+  "actual_share": 0.19682
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.5775561254833926,
+  "actual_share": 0.19682
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "coral",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.61646916186972,
+  "actual_share": 0.19682
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.592441505979642,
+  "actual_share": 0.19682
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.7351509747442007,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.5669094056298953,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.6215196397641294,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.5837809875073046,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.747051204888272,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.6079808711891617,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.5427919422272669,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.6378290936195289,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "domain",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.757025110247042,
+  "actual_share": 0.19892
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.6432211040048523,
+  "actual_share": 0.19892
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "coral",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.5984210530423223,
+  "actual_share": 0.19892
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.65458625294353,
+  "actual_share": 0.19892
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.7779912181218561,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.628569379832036,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.6185266620920884,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.6400304518749433,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.7263992402579621,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.6780841819005083,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.526061350482978,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.6924769629287892,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "domain",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.365833165282865,
+  "actual_share": 0.12630666666666668
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.3927493521489889,
+  "actual_share": 0.12630666666666668
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "coral",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.4152223240245049,
+  "actual_share": 0.12630666666666668
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.7823537452044135,
+  "actual_share": 0.12630666666666668
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.35409455450242333,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.4258518266836394,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.46251862803050753,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.7860601525892132,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.28159278522208026,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.30064031998741503,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.13462639810254268,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.6889943791839146,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "domain",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.21438595635722604,
+  "actual_share": 0.12592
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.3829915649663355,
+  "actual_share": 0.12592
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "coral",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.5173681857913088,
+  "actual_share": 0.12592
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.7336324109880517,
+  "actual_share": 0.12592
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.22879969017479018,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.3932443217624131,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.5777908510431623,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.7413105658197923,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.2224120824504851,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.28080562817355165,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.3179657440172372,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.6257740994226288,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "domain",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.39964896617734863,
+  "actual_share": 0.12654
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.448873189621951,
+  "actual_share": 0.12654
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "coral",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.4324090002532736,
+  "actual_share": 0.12654
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.7579332891052201,
+  "actual_share": 0.12654
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.36130295074343893,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.46491668861889734,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.4702277793426459,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.7699235881816767,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.6165846239625461,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.3933801630248335,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.2965143949714339,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.6445162220613085,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "domain",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.7054453347779281,
+  "actual_share": 0.19620666666666667
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.5522534935605178,
+  "actual_share": 0.19620666666666667
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "coral",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.5420482197813131,
+  "actual_share": 0.19620666666666667
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.6234448912018322,
+  "actual_share": 0.19620666666666667
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.6711005559245147,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.5574841825543773,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.6964631483018163,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.6179243709878846,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.771333529695655,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.5055454774216092,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.4890119157935089,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.652738511912331,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "domain",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.6362436230402908,
+  "actual_share": 0.19639333333333334
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.6353032040539635,
+  "actual_share": 0.19639333333333334
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "coral",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.4640986031747075,
+  "actual_share": 0.19639333333333334
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.6734942203393994,
+  "actual_share": 0.19639333333333334
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.6183555331754169,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.6484604511022396,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.6062274285835156,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.6580155587749529,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.8082633346757194,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.5443785661028959,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.4759270523127169,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.6512377065779095,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "domain",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.5705895091739548,
+  "actual_share": 0.19698
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.6726524903699197,
+  "actual_share": 0.19698
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "coral",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.47942050037623984,
+  "actual_share": 0.19698
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.7529011565720192,
+  "actual_share": 0.19698
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.49924053460246365,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.6783252222487914,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.6302551856894656,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.7210655058971864,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.7200722475269001,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.6142289796568459,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.4778840820101872,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.7375852047203303,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "domain",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.6417067409886491,
+  "actual_share": 0.12746666666666667
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.7912324386205872,
+  "actual_share": 0.12746666666666667
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "coral",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.7168278804348139,
+  "actual_share": 0.12746666666666667
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.8686634016499479,
+  "actual_share": 0.12746666666666667
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.6753690938322835,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.7832716544074354,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.7585855829856263,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.8741649545104055,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.5433848756057343,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.8509031231798178,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.6555560182577798,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.8113886781867286,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "domain",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.28302638295367755,
+  "actual_share": 0.12517333333333333
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.7643385783404181,
+  "actual_share": 0.12517333333333333
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "coral",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.7557322002676168,
+  "actual_share": 0.12517333333333333
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.8684516112218975,
+  "actual_share": 0.12517333333333333
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.3156715426973205,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.766785535694505,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.7364685580049131,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.8733050861138226,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.3077437215027066,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.7629106669353404,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.3944881027698567,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.8532512651408617,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "domain",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.4259463087348872,
+  "actual_share": 0.12584
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.7127786244077493,
+  "actual_share": 0.12584
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "coral",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.6920787794455774,
+  "actual_share": 0.12584
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.8595333663357654,
+  "actual_share": 0.12584
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.5032089271028182,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.7075536359397837,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.7887220783984857,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.8559509149773361,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.3034196544892554,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.7655974888855394,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.3965190252391657,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.8061094261219715,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "domain",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.6779160060349947,
+  "actual_share": 0.49584666666666666
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.7148429429504328,
+  "actual_share": 0.49584666666666666
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "coral",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.5965416771456091,
+  "actual_share": 0.49584666666666666
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.7015588986845991,
+  "actual_share": 0.49584666666666666
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.7257199559146856,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.6894142370409491,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.7319176104009619,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.6998593228409539,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.668419696193091,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.7155808639192986,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.5898223078726672,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.7028355706050453,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "domain",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.577677452312753,
+  "actual_share": 0.49342
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.7339336095993485,
+  "actual_share": 0.49342
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "coral",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.5376931848348506,
+  "actual_share": 0.49342
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.7433483021018232,
+  "actual_share": 0.49342
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.5776112693777823,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.7013738712185089,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.669406826561401,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.718876018154428,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.4611627257415136,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.7343570102341805,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.5301411478841402,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.7426489495340513,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "domain",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.6833478377267088,
+  "actual_share": 0.49476
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.7382345081490818,
+  "actual_share": 0.49476
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "coral",
+  "model": "xgb",
+  "share": -1.0,
+  "auc": 0.42391600598928403,
+  "actual_share": 0.49476
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "share": -1.0,
+  "auc": 0.7071264799473633,
+  "actual_share": 0.49476
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.7501922921970359,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.6893015807763833,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.1,
+  "auc": 0.6585944571058353,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.1,
+  "auc": 0.686779298407436,
+  "actual_share": 0.1
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "domain",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.6369613887774928,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.7386218678956449,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "coral",
+  "model": "xgb",
+  "share": 0.5,
+  "auc": 0.415211203466746,
+  "actual_share": 0.5
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "share": 0.5,
+  "auc": 0.7088661913914522,
+  "actual_share": 0.5
+ }
+]

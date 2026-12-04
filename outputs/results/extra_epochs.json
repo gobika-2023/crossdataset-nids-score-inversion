@@ -1,0 +1,1730 @@
+[
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.6855684938161646
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.45824077688172404
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.26512516443499834
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.30000308874512677
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.5967680494509138
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.5348762892837018
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.5144207182045983
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.5021713345064035
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.5560356947705737
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.5436391214168956
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.5603210765641936
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.5463754480037757
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.6831669600161077
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.5321190669975322
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.26807782468363356
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.3469870178361576
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.6023629044627757
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.5466246767198043
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.5196921906192651
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.5056156546881843
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.5504132177435153
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.5388275094830441
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.5650039371835408
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.5674736022309722
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.685480762025362
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.5488610548064665
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.2726809134420926
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.3188179988363006
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.630059978433496
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.5854460506064616
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.5678959423620691
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.5359442736111368
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.5590573928623543
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.5431709480737654
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.5456370946420561
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.55155361286176
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.6722211371819179
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.5192918758673851
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.3777061322588143
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.41065767382685037
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.6312248208923621
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.6061123695781119
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.579153207677916
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.5651635693803783
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.6570364890184834
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.6164985813595996
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.6120538657671126
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.5778342459061085
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.6567797472358851
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.5635549753838314
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.393744033852951
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.41776922456761056
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.6620760621431121
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.6104229897266301
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.5773978404628946
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.5309602502715752
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.6749751169343235
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.6096128345156835
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.5928275949317329
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.567612233918056
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.6780644957728119
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.584705081441206
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.441246172559581
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.43802891441843517
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.6657255462641057
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.6417797925289798
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.6430869173736757
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.5881163003837631
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.6919364548134166
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.6552144235243228
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.6542812827709573
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.6038797607424901
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.12167091428856763
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.29342702401643184
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.6660909013912958
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.6495481514985857
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.09125785211404311
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.10243928818577719
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.39379344006774686
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.7963920010404635
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.4863324591105342
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.6384079246319763
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.7823142173326633
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.82284003252888
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.15712488849445222
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.1467540478850709
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.45314291753681335
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.3967639636059279
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.0907131293724645
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.10431831746742505
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.381725923133611
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.29734999421621006
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.4531248851389553
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.5504679679169072
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.7330687488606753
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.7793144896556754
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.12852857865177414
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.17121728030369446
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.5302177817325769
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.676340574708938
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.09427074846411379
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.12063213060486427
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.44824018885108047
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.5999474343831392
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.5441703672816317
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.7046894248238453
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.7581553831905914
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.8124528102116351
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.6972609706576841
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.7685679241615992
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.4065738070021471
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.42599281565034375
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.7221118638356587
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.737684270565991
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.5534482809548747
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.565759394345502
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.6962553900220273
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.6909909729471033
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.623284817169318
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.5910729531994017
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.7170717576138869
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.7388688436079975
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.4443926177763541
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.4512472764974109
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.7227691048667361
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.7243370947302527
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.6354569600279889
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.6947024382983737
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.6908245944263561
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.6950742780438792
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.6738314062459195
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.6717883950940454
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.6737675168168091
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.7489052659591469
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.49093896655241415
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.5785051818146142
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.7178087891699787
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.7621590346055047
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.6727769042430937
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.6136636458636007
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.6907304896837649
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.7160426777139355
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.752972278351199
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.6954280567260827
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.25066820921971594
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.42669237335357296
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.8014542929861936
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.8173530962178359
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.24148581244278902
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.42537011050357315
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.790799127291123
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.7637375474682442
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.7035071939289184
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.8692196360464295
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.8687683818177283
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.851970067911644
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.25407758467857855
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.5527400566245836
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.6781708495622985
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.7566545903869624
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.3686976002232888
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.4315600530264397
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.7637247602008133
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.7845020107776111
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.7447893224113934
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.8832907424588281
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.8687198431712082
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.841496793527672
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.25940725850817414
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.5897622518202658
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.7031058159006653
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.6889362446704557
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.2422352124203896
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.4516714892899302
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.7130765578351207
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.7936003025426219
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.7007217929418394
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.8301066886936479
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.8600685531878859
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.8512173223502775
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.777054557015546
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.737374362010605
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.6908273524172314
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.7293741458522705
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.7565409959455457
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.7673505421628409
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.7148273482918397
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.7240826239273802
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.7565069355157379
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.7551172096246836
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.7014326372515765
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.7262782817850311
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.7796361584371722
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.7442547737909753
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.7012940166440889
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.7134332665852195
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.7861650027234537
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.7592514609014718
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.734014996876768
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.7553750856606825
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.7607634093947186
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.7481658781711842
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.7435131655028386
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.7479671544161437
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.776571381908411
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.7397207121107892
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.6809724478517208
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.7284315299953068
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.784448953215668
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.769062075650446
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.7380093028153769
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.7777273346710002
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 1,
+  "auc": 0.7526603848112411
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 3,
+  "auc": 0.7470963741568744
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 12,
+  "auc": 0.7070538565446087
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "epochs": 30,
+  "auc": 0.7292655005540472
+ }
+]
