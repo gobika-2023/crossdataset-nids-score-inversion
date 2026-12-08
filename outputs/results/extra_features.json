@@ -1,0 +1,1782 @@
+{
+ "feature_names": [
+  "duration",
+  "fwd_packets",
+  "bwd_packets",
+  "total_packets",
+  "fwd_bytes",
+  "bwd_bytes",
+  "total_bytes",
+  "fwd_packet_ratio",
+  "bwd_packet_ratio",
+  "fwd_byte_ratio",
+  "bwd_byte_ratio",
+  "bytes_per_packet",
+  "fwd_bytes_per_packet",
+  "bwd_bytes_per_packet",
+  "packet_rate",
+  "byte_rate",
+  "fwd_packet_rate",
+  "bwd_packet_rate",
+  "fwd_mean_packet_size",
+  "bwd_mean_packet_size",
+  "packet_size_min_proxy",
+  "packet_size_max_proxy",
+  "packet_size_mean",
+  "packet_size_std_proxy",
+  "fwd_iat_mean",
+  "bwd_iat_mean",
+  "fwd_iat_std",
+  "bwd_iat_std",
+  "fwd_iat_max",
+  "bwd_iat_max",
+  "fwd_iat_min",
+  "bwd_iat_min",
+  "packet_count_asymmetry",
+  "byte_count_asymmetry",
+  "packet_size_asymmetry",
+  "iat_mean_asymmetry",
+  "iat_std_asymmetry",
+  "iat_max_asymmetry",
+  "iat_min_asymmetry",
+  "packet_rate_asymmetry",
+  "is_tcp",
+  "is_udp",
+  "is_icmp"
+ ],
+ "univariate_auc": {
+  "unsw": [
+   0.22915041007371406,
+   0.21315403012671044,
+   0.13208607620354754,
+   0.14066239982683248,
+   0.13702143473835443,
+   0.12752885289836297,
+   0.10699320747883198,
+   0.9004736315757698,
+   0.09952636842423035,
+   0.887570103143287,
+   0.11242989867136861,
+   0.13345647332758825,
+   0.2500849603645083,
+   0.1083510281316489,
+   0.7626952413456494,
+   0.7447769087524778,
+   0.7653412624786068,
+   0.07524053424421501,
+   0.25452289863924193,
+   0.10840233116984274,
+   0.11528231874191923,
+   0.12642069711130477,
+   0.13345647332758825,
+   0.36214810351205406,
+   0.2790502793691461,
+   0.2195358888156687,
+   0.3048645540270977,
+   0.2708152221622708,
+   0.2790502793691461,
+   0.2195358888156687,
+   0.2790502793691461,
+   0.2195358888156687,
+   0.9004736315757698,
+   0.8875701013286315,
+   0.8843109652014223,
+   0.8093445133761972,
+   0.332372105680437,
+   0.8093445133761972,
+   0.8093445133761972,
+   0.9019735592762579,
+   0.26841235128116364,
+   0.6747245889808503,
+   0.49990273264063717
+  ],
+  "cic18": [
+   0.43419685241397943,
+   0.46280654922842435,
+   0.3663199368651938,
+   0.39964202304324764,
+   0.2881009078379482,
+   0.3517744989339277,
+   0.3341818125221421,
+   0.5432675242894998,
+   0.4567324757105003,
+   0.2761798771463789,
+   0.35093820148304417,
+   0.3281425192241434,
+   0.29944386543951873,
+   0.35411240230679036,
+   0.5547604825657044,
+   0.29677327172714313,
+   0.569887683792266,
+   0.428829858754919,
+   0.29944386543951873,
+   0.35411240230679036,
+   0.3059886130517669,
+   0.3445925023323682,
+   0.3281425192241434,
+   0.3458383001588418,
+   0.4813332798266567,
+   0.43375525951365446,
+   0.40740603436771694,
+   0.4647576673205049,
+   0.47872518377842443,
+   0.43712094836860765,
+   0.6131658474502919,
+   0.4482370110502184,
+   0.5432675242894998,
+   0.6098617841636995,
+   0.6180314884455886,
+   0.5569351080056864,
+   0.3781363056617055,
+   0.520961980862743,
+   0.6268466968234508,
+   0.5458100807394917,
+   0.6547274057728669,
+   0.35396241663380384,
+   0.5
+  ],
+  "cic17": [
+   0.5372349139773657,
+   0.5463666948838182,
+   0.4880305431197452,
+   0.5236016350229403,
+   0.3618473501640796,
+   0.5428116255027932,
+   0.5083685892814523,
+   0.5036097087075153,
+   0.49639029129248446,
+   0.25985572721523154,
+   0.714456862084833,
+   0.5212219771945952,
+   0.34185640223271446,
+   0.5603395198018217,
+   0.44427784655713604,
+   0.41524436489730865,
+   0.44216799524943395,
+   0.4315761820016366,
+   0.34185640223271446,
+   0.5603382603019293,
+   0.379351001298723,
+   0.5389762328401256,
+   0.5212219771945952,
+   0.5575524434158773,
+   0.5975012796149765,
+   0.5036516823617423,
+   0.6559971206318034,
+   0.5999549661901231,
+   0.6016951486003248,
+   0.5052668777069795,
+   0.43218022294259945,
+   0.48306436217788695,
+   0.5036097087075153,
+   0.26929752146303765,
+   0.2736591891514736,
+   0.5743790562518215,
+   0.5744121730220361,
+   0.5640959820167041,
+   0.4769769158739845,
+   0.5027231592904576,
+   0.720022129261665,
+   0.2802761267491558,
+   0.5
+  ]
+ },
+ "directions": {
+  "unsw>cic18": {
+   "spearman_orientation": 0.5100113699802136,
+   "n_flipped": 5,
+   "n_flipped_strong": 5,
+   "n_strong": 33,
+   "ranked": [
+    {
+     "feature": "fwd_byte_ratio",
+     "auc_source": 0.887570103143287,
+     "auc_target": 0.2761798771463789,
+     "flip": 0.08674598809992108
+    },
+    {
+     "feature": "byte_rate",
+     "auc_source": 0.7447769087524778,
+     "auc_target": 0.29677327172714313,
+     "flip": 0.04974521032250969
+    },
+    {
+     "feature": "is_tcp",
+     "auc_source": 0.26841235128116364,
+     "auc_target": 0.6547274057728669,
+     "flip": 0.035832956095303556
+    },
+    {
+     "feature": "is_udp",
+     "auc_source": 0.6747245889808503,
+     "auc_target": 0.35396241663380384,
+     "flip": 0.025516356729415286
+    },
+    {
+     "feature": "fwd_iat_min",
+     "auc_source": 0.2790502793691461,
+     "auc_target": 0.6131658474502919,
+     "flip": 0.025003962379095825
+    },
+    {
+     "feature": "is_icmp",
+     "auc_source": 0.49990273264063717,
+     "auc_target": 0.5,
+     "flip": 0.0
+    },
+    {
+     "feature": "fwd_iat_mean",
+     "auc_source": 0.2790502793691461,
+     "auc_target": 0.4813332798266567,
+     "flip": -0.0041244066073945285
+    },
+    {
+     "feature": "fwd_iat_max",
+     "auc_source": 0.2790502793691461,
+     "auc_target": 0.47872518377842443,
+     "flip": -0.00470066470062988
+    },
+    {
+     "feature": "iat_max_asymmetry",
+     "auc_source": 0.8093445133761972,
+     "auc_target": 0.520961980862743,
+     "flip": -0.006484473769386402
+    },
+    {
+     "feature": "bwd_iat_std",
+     "auc_source": 0.2708152221622708,
+     "auc_target": 0.4647576673205049,
+     "flip": -0.008077006185633432
+    },
+    {
+     "feature": "fwd_packets",
+     "auc_source": 0.21315403012671041,
+     "auc_target": 0.46280654922842435,
+     "flip": -0.01066879145950707
+    },
+    {
+     "feature": "packet_rate",
+     "auc_source": 0.7626952413456494,
+     "auc_target": 0.5547604825657044,
+     "flip": -0.014385318183801949
+    },
+    {
+     "feature": "bwd_iat_min",
+     "auc_source": 0.2195358888156687,
+     "auc_target": 0.4482370110502184,
+     "flip": -0.014517660688044857
+    },
+    {
+     "feature": "bwd_packet_ratio",
+     "auc_source": 0.09952636842423035,
+     "auc_target": 0.4567324757105003,
+     "flip": -0.01732750258150877
+    },
+    {
+     "feature": "fwd_packet_ratio",
+     "auc_source": 0.9004736315757698,
+     "auc_target": 0.5432675242894998,
+     "flip": -0.017327502581508798
+    },
+    {
+     "feature": "packet_count_asymmetry",
+     "auc_source": 0.9004736315757698,
+     "auc_target": 0.5432675242894998,
+     "flip": -0.017327502581508798
+    },
+    {
+     "feature": "iat_mean_asymmetry",
+     "auc_source": 0.8093445133761972,
+     "auc_target": 0.5569351080056864,
+     "flip": -0.017612563280040273
+    },
+    {
+     "feature": "bwd_iat_max",
+     "auc_source": 0.2195358888156687,
+     "auc_target": 0.43712094836860765,
+     "flip": -0.01763531732791213
+    },
+    {
+     "feature": "duration",
+     "auc_source": 0.22915041007371406,
+     "auc_target": 0.43419685241397943,
+     "flip": -0.017822755539532543
+    },
+    {
+     "feature": "fwd_iat_std",
+     "auc_source": 0.3048645540270977,
+     "auc_target": 0.40740603436771694,
+     "flip": -0.01806836477805514
+    },
+    {
+     "feature": "packet_rate_asymmetry",
+     "auc_source": 0.9019735592762579,
+     "auc_target": 0.5458100807394917,
+     "flip": -0.01841444120558621
+    },
+    {
+     "feature": "fwd_packet_rate",
+     "auc_source": 0.7653412624786068,
+     "auc_target": 0.569887683792266,
+     "flip": -0.018544086249145515
+    },
+    {
+     "feature": "bwd_iat_mean",
+     "auc_source": 0.2195358888156687,
+     "auc_target": 0.43375525951365446,
+     "flip": -0.01857927226113959
+    },
+    {
+     "feature": "iat_std_asymmetry",
+     "auc_source": 0.332372105680437,
+     "auc_target": 0.3781363056617055,
+     "flip": -0.020427754475931162
+    },
+    {
+     "feature": "packet_size_std_proxy",
+     "auc_source": 0.36214810351205406,
+     "auc_target": 0.3458383001588418,
+     "flip": -0.02125148268890913
+    },
+    {
+     "feature": "bwd_packet_rate",
+     "auc_source": 0.07524053424421501,
+     "auc_target": 0.428829858754919,
+     "flip": -0.030230191173024355
+    },
+    {
+     "feature": "total_packets",
+     "auc_source": 0.14066239982683248,
+     "auc_target": 0.39964202304324764,
+     "flip": -0.036062394597873436
+    },
+    {
+     "feature": "iat_min_asymmetry",
+     "auc_source": 0.8093445133761972,
+     "auc_target": 0.6268466968234508,
+     "flip": -0.03923932970222842
+    },
+    {
+     "feature": "byte_count_asymmetry",
+     "auc_source": 0.8875701013286315,
+     "auc_target": 0.6098617841636995,
+     "flip": -0.04257914282046926
+    },
+    {
+     "feature": "packet_size_asymmetry",
+     "auc_source": 0.8843109652014223,
+     "auc_target": 0.6180314884455886,
+     "flip": -0.04536079524868469
+    },
+    {
+     "feature": "bwd_packets",
+     "auc_source": 0.1320860762035475,
+     "auc_target": 0.3663199368651938,
+     "flip": -0.04918275656128404
+    },
+    {
+     "feature": "fwd_mean_packet_size",
+     "auc_source": 0.25452289863924193,
+     "auc_target": 0.29944386543951873,
+     "flip": -0.0492319385720251
+    },
+    {
+     "feature": "fwd_bytes_per_packet",
+     "auc_source": 0.2500849603645083,
+     "auc_target": 0.29944386543951873,
+     "flip": -0.05012199431782369
+    },
+    {
+     "feature": "bwd_bytes",
+     "auc_source": 0.12752885289836297,
+     "auc_target": 0.3517744989339277,
+     "flip": -0.05520972241179487
+    },
+    {
+     "feature": "bwd_mean_packet_size",
+     "auc_source": 0.10840233116984277,
+     "auc_target": 0.35411240230679036,
+     "flip": -0.05712924316789272
+    },
+    {
+     "feature": "bwd_bytes_per_packet",
+     "auc_source": 0.10835102813164887,
+     "auc_target": 0.35411240230679036,
+     "flip": -0.05713672764488919
+    },
+    {
+     "feature": "bwd_byte_ratio",
+     "auc_source": 0.1124298986713686,
+     "auc_target": 0.35093820148304417,
+     "flip": -0.05777189635544461
+    },
+    {
+     "feature": "packet_size_max_proxy",
+     "auc_source": 0.12642069711130477,
+     "auc_target": 0.3445925023323682,
+     "flip": -0.058057024642350415
+    },
+    {
+     "feature": "bytes_per_packet",
+     "auc_source": 0.13345647332758825,
+     "auc_target": 0.3281425192241434,
+     "flip": -0.06299324708861868
+    },
+    {
+     "feature": "packet_size_mean",
+     "auc_source": 0.13345647332758825,
+     "auc_target": 0.3281425192241434,
+     "flip": -0.06299324708861868
+    },
+    {
+     "feature": "total_bytes",
+     "auc_source": 0.10699320747883201,
+     "auc_target": 0.3341818125221421,
+     "flip": -0.06516767400234665
+    },
+    {
+     "feature": "packet_size_min_proxy",
+     "auc_source": 0.11528231874191924,
+     "auc_target": 0.3059886130517669,
+     "flip": -0.07463961092438852
+    },
+    {
+     "feature": "fwd_bytes",
+     "auc_source": 0.13702143473835443,
+     "auc_target": 0.2881009078379482,
+     "flip": -0.07691482845322678
+    }
+   ]
+  },
+  "unsw>cic17": {
+   "spearman_orientation": -0.20981453211194634,
+   "n_flipped": 28,
+   "n_flipped_strong": 17,
+   "n_strong": 25,
+   "ranked": [
+    {
+     "feature": "fwd_byte_ratio",
+     "auc_source": 0.887570103143287,
+     "auc_target": 0.25985572721523154,
+     "flip": 0.09307274057246236
+    },
+    {
+     "feature": "byte_count_asymmetry",
+     "auc_source": 0.8875701013286315,
+     "auc_target": 0.26929752146303765,
+     "flip": 0.08941338298333693
+    },
+    {
+     "feature": "packet_size_asymmetry",
+     "auc_source": 0.8843109652014223,
+     "auc_target": 0.2736591891514736,
+     "flip": 0.08698525548166974
+    },
+    {
+     "feature": "bwd_byte_ratio",
+     "auc_source": 0.1124298986713686,
+     "auc_target": 0.714456862084833,
+     "flip": 0.08311706776883908
+    },
+    {
+     "feature": "is_tcp",
+     "auc_source": 0.26841235128116364,
+     "auc_target": 0.720022129261665,
+     "flip": 0.050954407581820876
+    },
+    {
+     "feature": "is_udp",
+     "auc_source": 0.6747245889808503,
+     "auc_target": 0.2802761267491558,
+     "flip": 0.0383911634430342
+    },
+    {
+     "feature": "fwd_iat_std",
+     "auc_source": 0.3048645540270977,
+     "auc_target": 0.6559971206318034,
+     "flip": 0.030440567704975587
+    },
+    {
+     "feature": "bwd_bytes_per_packet",
+     "auc_source": 0.10835102813164887,
+     "auc_target": 0.5603395198018217,
+     "flip": 0.023631910893413495
+    },
+    {
+     "feature": "bwd_mean_packet_size",
+     "auc_source": 0.10840233116984277,
+     "auc_target": 0.5603382603019293,
+     "flip": 0.02362832207550275
+    },
+    {
+     "feature": "bwd_iat_std",
+     "auc_source": 0.2708152221622708,
+     "auc_target": 0.5999549661901231,
+     "flip": 0.022908156720061103
+    },
+    {
+     "feature": "fwd_iat_max",
+     "auc_source": 0.2790502793691461,
+     "auc_target": 0.6016951486003248,
+     "flip": 0.022469514672754938
+    },
+    {
+     "feature": "fwd_iat_mean",
+     "auc_source": 0.2790502793691461,
+     "auc_target": 0.5975012796149765,
+     "flip": 0.021542880492079818
+    },
+    {
+     "feature": "byte_rate",
+     "auc_source": 0.7447769087524778,
+     "auc_target": 0.41524436489730865,
+     "flip": 0.020746222359789786
+    },
+    {
+     "feature": "bwd_bytes",
+     "auc_source": 0.12752885289836297,
+     "auc_target": 0.5428116255027932,
+     "flip": 0.015946095260311068
+    },
+    {
+     "feature": "fwd_packet_rate",
+     "auc_source": 0.7653412624786068,
+     "auc_target": 0.44216799524943395,
+     "flip": 0.01534521715218398
+    },
+    {
+     "feature": "packet_rate",
+     "auc_source": 0.7626952413456494,
+     "auc_target": 0.44427784655713604,
+     "flip": 0.014637944546972455
+    },
+    {
+     "feature": "packet_size_max_proxy",
+     "auc_source": 0.12642069711130477,
+     "auc_target": 0.5389762328401256,
+     "flip": 0.014560713893641605
+    },
+    {
+     "feature": "fwd_packets",
+     "auc_source": 0.21315403012671041,
+     "auc_target": 0.5463666948838182,
+     "flip": 0.013300099563767718
+    },
+    {
+     "feature": "iat_std_asymmetry",
+     "auc_source": 0.332372105680437,
+     "auc_target": 0.5744121730220361,
+     "flip": 0.012473555875426897
+    },
+    {
+     "feature": "duration",
+     "auc_source": 0.22915041007371406,
+     "auc_target": 0.5372349139773657,
+     "flip": 0.010085061181710025
+    },
+    {
+     "feature": "total_packets",
+     "auc_source": 0.14066239982683248,
+     "auc_target": 0.5236016350229403,
+     "flip": 0.008480954889306358
+    },
+    {
+     "feature": "packet_size_std_proxy",
+     "auc_source": 0.36214810351205406,
+     "auc_target": 0.5575524434158773,
+     "flip": 0.007933713472393881
+    },
+    {
+     "feature": "bytes_per_packet",
+     "auc_source": 0.13345647332758825,
+     "auc_target": 0.5212219771945952,
+     "flip": 0.007778778363868411
+    },
+    {
+     "feature": "packet_size_mean",
+     "auc_source": 0.13345647332758825,
+     "auc_target": 0.5212219771945952,
+     "flip": 0.007778778363868411
+    },
+    {
+     "feature": "iat_min_asymmetry",
+     "auc_source": 0.8093445133761972,
+     "auc_target": 0.4769769158739845,
+     "flip": 0.007122064755381515
+    },
+    {
+     "feature": "total_bytes",
+     "auc_source": 0.10699320747883201,
+     "auc_target": 0.5083685892814523,
+     "flip": 0.0032889124314306115
+    },
+    {
+     "feature": "bwd_iat_max",
+     "auc_source": 0.2195358888156687,
+     "auc_target": 0.5052668777069795,
+     "flip": 0.0014771701748045837
+    },
+    {
+     "feature": "bwd_iat_mean",
+     "auc_source": 0.2195358888156687,
+     "auc_target": 0.5036516823617423,
+     "flip": 0.0010241658479135517
+    },
+    {
+     "feature": "is_icmp",
+     "auc_source": 0.49990273264063717,
+     "auc_target": 0.5,
+     "flip": 0.0
+    },
+    {
+     "feature": "packet_rate_asymmetry",
+     "auc_source": 0.9019735592762579,
+     "auc_target": 0.5027231592904576,
+     "flip": -0.0010946380324614636
+    },
+    {
+     "feature": "fwd_packet_ratio",
+     "auc_source": 0.9004736315757698,
+     "auc_target": 0.5036097087075153,
+     "flip": -0.0014455931550293357
+    },
+    {
+     "feature": "packet_count_asymmetry",
+     "auc_source": 0.9004736315757698,
+     "auc_target": 0.5036097087075153,
+     "flip": -0.0014455931550293357
+    },
+    {
+     "feature": "bwd_packet_ratio",
+     "auc_source": 0.09952636842423035,
+     "auc_target": 0.49639029129248446,
+     "flip": -0.0014455931550294242
+    },
+    {
+     "feature": "bwd_packets",
+     "auc_source": 0.1320860762035475,
+     "auc_target": 0.4880305431197452,
+     "flip": -0.0044037298465269895
+    },
+    {
+     "feature": "bwd_iat_min",
+     "auc_source": 0.2195358888156687,
+     "auc_target": 0.48306436217788695,
+     "flip": -0.00474983860911868
+    },
+    {
+     "feature": "fwd_iat_min",
+     "auc_source": 0.2790502793691461,
+     "auc_target": 0.43218022294259945,
+     "flip": -0.014984760794079446
+    },
+    {
+     "feature": "iat_max_asymmetry",
+     "auc_source": 0.8093445133761972,
+     "auc_target": 0.5640959820167041,
+     "flip": -0.01982774036632681
+    },
+    {
+     "feature": "iat_mean_asymmetry",
+     "auc_source": 0.8093445133761972,
+     "auc_target": 0.5743790562518215,
+     "flip": -0.023008752961600522
+    },
+    {
+     "feature": "bwd_packet_rate",
+     "auc_source": 0.07524053424421501,
+     "auc_target": 0.4315761820016366,
+     "flip": -0.0290636643779559
+    },
+    {
+     "feature": "fwd_mean_packet_size",
+     "auc_source": 0.25452289863924193,
+     "auc_target": 0.34185640223271446,
+     "flip": -0.038820631978674906
+    },
+    {
+     "feature": "fwd_bytes_per_packet",
+     "auc_source": 0.2500849603645083,
+     "auc_target": 0.34185640223271446,
+     "flip": -0.03952246350411043
+    },
+    {
+     "feature": "packet_size_min_proxy",
+     "auc_source": 0.11528231874191924,
+     "auc_target": 0.379351001298723,
+     "flip": -0.04641580302646448
+    },
+    {
+     "feature": "fwd_bytes",
+     "auc_source": 0.13702143473835443,
+     "auc_target": 0.3618473501640796,
+     "flip": -0.050146450624536903
+    }
+   ]
+  },
+  "cic18>unsw": {
+   "spearman_orientation": 0.5100113699802136,
+   "n_flipped": 5,
+   "n_flipped_strong": 5,
+   "n_strong": 33,
+   "ranked": [
+    {
+     "feature": "fwd_byte_ratio",
+     "auc_source": 0.2761798771463789,
+     "auc_target": 0.887570103143287,
+     "flip": 0.08674598809992108
+    },
+    {
+     "feature": "byte_rate",
+     "auc_source": 0.29677327172714313,
+     "auc_target": 0.7447769087524778,
+     "flip": 0.04974521032250969
+    },
+    {
+     "feature": "is_tcp",
+     "auc_source": 0.6547274057728669,
+     "auc_target": 0.26841235128116364,
+     "flip": 0.035832956095303556
+    },
+    {
+     "feature": "is_udp",
+     "auc_source": 0.35396241663380384,
+     "auc_target": 0.6747245889808503,
+     "flip": 0.025516356729415286
+    },
+    {
+     "feature": "fwd_iat_min",
+     "auc_source": 0.6131658474502919,
+     "auc_target": 0.2790502793691461,
+     "flip": 0.025003962379095825
+    },
+    {
+     "feature": "is_icmp",
+     "auc_source": 0.5,
+     "auc_target": 0.49990273264063717,
+     "flip": 0.0
+    },
+    {
+     "feature": "fwd_iat_mean",
+     "auc_source": 0.4813332798266567,
+     "auc_target": 0.2790502793691461,
+     "flip": -0.0041244066073945285
+    },
+    {
+     "feature": "fwd_iat_max",
+     "auc_source": 0.47872518377842443,
+     "auc_target": 0.2790502793691461,
+     "flip": -0.00470066470062988
+    },
+    {
+     "feature": "iat_max_asymmetry",
+     "auc_source": 0.520961980862743,
+     "auc_target": 0.8093445133761972,
+     "flip": -0.006484473769386402
+    },
+    {
+     "feature": "bwd_iat_std",
+     "auc_source": 0.4647576673205049,
+     "auc_target": 0.2708152221622708,
+     "flip": -0.008077006185633432
+    },
+    {
+     "feature": "fwd_packets",
+     "auc_source": 0.46280654922842435,
+     "auc_target": 0.21315403012671041,
+     "flip": -0.01066879145950707
+    },
+    {
+     "feature": "packet_rate",
+     "auc_source": 0.5547604825657044,
+     "auc_target": 0.7626952413456494,
+     "flip": -0.014385318183801949
+    },
+    {
+     "feature": "bwd_iat_min",
+     "auc_source": 0.4482370110502184,
+     "auc_target": 0.2195358888156687,
+     "flip": -0.014517660688044857
+    },
+    {
+     "feature": "bwd_packet_ratio",
+     "auc_source": 0.4567324757105003,
+     "auc_target": 0.09952636842423035,
+     "flip": -0.01732750258150877
+    },
+    {
+     "feature": "fwd_packet_ratio",
+     "auc_source": 0.5432675242894998,
+     "auc_target": 0.9004736315757698,
+     "flip": -0.017327502581508798
+    },
+    {
+     "feature": "packet_count_asymmetry",
+     "auc_source": 0.5432675242894998,
+     "auc_target": 0.9004736315757698,
+     "flip": -0.017327502581508798
+    },
+    {
+     "feature": "iat_mean_asymmetry",
+     "auc_source": 0.5569351080056864,
+     "auc_target": 0.8093445133761972,
+     "flip": -0.017612563280040273
+    },
+    {
+     "feature": "bwd_iat_max",
+     "auc_source": 0.43712094836860765,
+     "auc_target": 0.2195358888156687,
+     "flip": -0.01763531732791213
+    },
+    {
+     "feature": "duration",
+     "auc_source": 0.43419685241397943,
+     "auc_target": 0.22915041007371406,
+     "flip": -0.017822755539532543
+    },
+    {
+     "feature": "fwd_iat_std",
+     "auc_source": 0.40740603436771694,
+     "auc_target": 0.3048645540270977,
+     "flip": -0.01806836477805514
+    },
+    {
+     "feature": "packet_rate_asymmetry",
+     "auc_source": 0.5458100807394917,
+     "auc_target": 0.9019735592762579,
+     "flip": -0.01841444120558621
+    },
+    {
+     "feature": "fwd_packet_rate",
+     "auc_source": 0.569887683792266,
+     "auc_target": 0.7653412624786068,
+     "flip": -0.018544086249145515
+    },
+    {
+     "feature": "bwd_iat_mean",
+     "auc_source": 0.43375525951365446,
+     "auc_target": 0.2195358888156687,
+     "flip": -0.01857927226113959
+    },
+    {
+     "feature": "iat_std_asymmetry",
+     "auc_source": 0.3781363056617055,
+     "auc_target": 0.332372105680437,
+     "flip": -0.020427754475931162
+    },
+    {
+     "feature": "packet_size_std_proxy",
+     "auc_source": 0.3458383001588418,
+     "auc_target": 0.36214810351205406,
+     "flip": -0.02125148268890913
+    },
+    {
+     "feature": "bwd_packet_rate",
+     "auc_source": 0.428829858754919,
+     "auc_target": 0.07524053424421501,
+     "flip": -0.030230191173024355
+    },
+    {
+     "feature": "total_packets",
+     "auc_source": 0.39964202304324764,
+     "auc_target": 0.14066239982683248,
+     "flip": -0.036062394597873436
+    },
+    {
+     "feature": "iat_min_asymmetry",
+     "auc_source": 0.6268466968234508,
+     "auc_target": 0.8093445133761972,
+     "flip": -0.03923932970222842
+    },
+    {
+     "feature": "byte_count_asymmetry",
+     "auc_source": 0.6098617841636995,
+     "auc_target": 0.8875701013286315,
+     "flip": -0.04257914282046926
+    },
+    {
+     "feature": "packet_size_asymmetry",
+     "auc_source": 0.6180314884455886,
+     "auc_target": 0.8843109652014223,
+     "flip": -0.04536079524868469
+    },
+    {
+     "feature": "bwd_packets",
+     "auc_source": 0.3663199368651938,
+     "auc_target": 0.1320860762035475,
+     "flip": -0.04918275656128404
+    },
+    {
+     "feature": "fwd_mean_packet_size",
+     "auc_source": 0.29944386543951873,
+     "auc_target": 0.25452289863924193,
+     "flip": -0.0492319385720251
+    },
+    {
+     "feature": "fwd_bytes_per_packet",
+     "auc_source": 0.29944386543951873,
+     "auc_target": 0.2500849603645083,
+     "flip": -0.05012199431782369
+    },
+    {
+     "feature": "bwd_bytes",
+     "auc_source": 0.3517744989339277,
+     "auc_target": 0.12752885289836297,
+     "flip": -0.05520972241179487
+    },
+    {
+     "feature": "bwd_mean_packet_size",
+     "auc_source": 0.35411240230679036,
+     "auc_target": 0.10840233116984277,
+     "flip": -0.05712924316789272
+    },
+    {
+     "feature": "bwd_bytes_per_packet",
+     "auc_source": 0.35411240230679036,
+     "auc_target": 0.10835102813164887,
+     "flip": -0.05713672764488919
+    },
+    {
+     "feature": "bwd_byte_ratio",
+     "auc_source": 0.35093820148304417,
+     "auc_target": 0.1124298986713686,
+     "flip": -0.05777189635544461
+    },
+    {
+     "feature": "packet_size_max_proxy",
+     "auc_source": 0.3445925023323682,
+     "auc_target": 0.12642069711130477,
+     "flip": -0.058057024642350415
+    },
+    {
+     "feature": "bytes_per_packet",
+     "auc_source": 0.3281425192241434,
+     "auc_target": 0.13345647332758825,
+     "flip": -0.06299324708861868
+    },
+    {
+     "feature": "packet_size_mean",
+     "auc_source": 0.3281425192241434,
+     "auc_target": 0.13345647332758825,
+     "flip": -0.06299324708861868
+    },
+    {
+     "feature": "total_bytes",
+     "auc_source": 0.3341818125221421,
+     "auc_target": 0.10699320747883201,
+     "flip": -0.06516767400234665
+    },
+    {
+     "feature": "packet_size_min_proxy",
+     "auc_source": 0.3059886130517669,
+     "auc_target": 0.11528231874191924,
+     "flip": -0.07463961092438852
+    },
+    {
+     "feature": "fwd_bytes",
+     "auc_source": 0.2881009078379482,
+     "auc_target": 0.13702143473835443,
+     "flip": -0.07691482845322678
+    }
+   ]
+  },
+  "cic18>cic17": {
+   "spearman_orientation": 0.12295608180663838,
+   "n_flipped": 25,
+   "n_flipped_strong": 11,
+   "n_strong": 21,
+   "ranked": [
+    {
+     "feature": "bwd_byte_ratio",
+     "auc_source": 0.35093820148304417,
+     "auc_target": 0.714456862084833,
+     "flip": 0.03196732556666797
+    },
+    {
+     "feature": "packet_size_asymmetry",
+     "auc_source": 0.6180314884455886,
+     "auc_target": 0.2736591891514736,
+     "flip": 0.02671534280043301
+    },
+    {
+     "feature": "byte_count_asymmetry",
+     "auc_source": 0.6098617841636995,
+     "auc_target": 0.26929752146303765,
+     "flip": 0.02534538590305828
+    },
+    {
+     "feature": "fwd_iat_std",
+     "auc_source": 0.40740603436771694,
+     "auc_target": 0.6559971206318034,
+     "flip": 0.014444392026516317
+    },
+    {
+     "feature": "iat_std_asymmetry",
+     "auc_source": 0.3781363056617055,
+     "auc_target": 0.5744121730220361,
+     "flip": 0.00906814230820569
+    },
+    {
+     "feature": "packet_size_std_proxy",
+     "auc_source": 0.3458383001588418,
+     "auc_target": 0.5575524434158773,
+     "flip": 0.008872382507003715
+    },
+    {
+     "feature": "bwd_bytes_per_packet",
+     "auc_source": 0.35411240230679036,
+     "auc_target": 0.5603395198018217,
+     "flip": 0.008802787589849625
+    },
+    {
+     "feature": "bwd_mean_packet_size",
+     "auc_source": 0.35411240230679036,
+     "auc_target": 0.5603382603019293,
+     "flip": 0.00880260384443603
+    },
+    {
+     "feature": "fwd_iat_min",
+     "auc_source": 0.6131658474502919,
+     "auc_target": 0.43218022294259945,
+     "flip": 0.0076748825445905975
+    },
+    {
+     "feature": "bwd_bytes",
+     "auc_source": 0.3517744989339277,
+     "auc_target": 0.5428116255027932,
+     "flip": 0.006345774641604555
+    },
+    {
+     "feature": "packet_size_max_proxy",
+     "auc_source": 0.3445925023323682,
+     "auc_target": 0.5389762328401256,
+     "flip": 0.006057198814194898
+    },
+    {
+     "feature": "fwd_packet_rate",
+     "auc_source": 0.569887683792266,
+     "auc_target": 0.44216799524943395,
+     "flip": 0.004041744861080382
+    },
+    {
+     "feature": "bytes_per_packet",
+     "auc_source": 0.3281425192241434,
+     "auc_target": 0.5212219771945952,
+     "flip": 0.003647155537745808
+    },
+    {
+     "feature": "packet_size_mean",
+     "auc_source": 0.3281425192241434,
+     "auc_target": 0.5212219771945952,
+     "flip": 0.003647155537745808
+    },
+    {
+     "feature": "bwd_iat_std",
+     "auc_source": 0.4647576673205049,
+     "auc_target": 0.5999549661901231,
+     "flip": 0.0035226461714400054
+    },
+    {
+     "feature": "packet_rate",
+     "auc_source": 0.5547604825657044,
+     "auc_target": 0.44427784655713604,
+     "flip": 0.003051372012131459
+    },
+    {
+     "feature": "iat_min_asymmetry",
+     "auc_source": 0.6268466968234508,
+     "auc_target": 0.4769769158739845,
+     "flip": 0.002920402172073492
+    },
+    {
+     "feature": "duration",
+     "auc_source": 0.43419685241397943,
+     "auc_target": 0.5372349139773657,
+     "flip": 0.0024501745398053734
+    },
+    {
+     "feature": "total_packets",
+     "auc_source": 0.39964202304324764,
+     "auc_target": 0.5236016350229403,
+     "flip": 0.0023686123437739247
+    },
+    {
+     "feature": "fwd_iat_max",
+     "auc_source": 0.47872518377842443,
+     "auc_target": 0.6016951486003248,
+     "flip": 0.002163545597097728
+    },
+    {
+     "feature": "fwd_iat_mean",
+     "auc_source": 0.4813332798266567,
+     "auc_target": 0.5975012796149765,
+     "flip": 0.0018200291031156678
+    },
+    {
+     "feature": "fwd_packets",
+     "auc_source": 0.46280654922842435,
+     "auc_target": 0.5463666948838182,
+     "flip": 0.0017245373836019598
+    },
+    {
+     "feature": "total_bytes",
+     "auc_source": 0.3341818125221421,
+     "auc_target": 0.5083685892814523,
+     "flip": 0.001387664306397057
+    },
+    {
+     "feature": "bwd_iat_max",
+     "auc_source": 0.43712094836860765,
+     "auc_target": 0.5052668777069795,
+     "flip": 0.0003311762752733954
+    },
+    {
+     "feature": "bwd_iat_mean",
+     "auc_source": 0.43375525951365446,
+     "auc_target": 0.5036516823617423,
+     "flip": 0.00024190475039218354
+    },
+    {
+     "feature": "is_icmp",
+     "auc_source": 0.5,
+     "auc_target": 0.5,
+     "flip": -0.0
+    },
+    {
+     "feature": "packet_rate_asymmetry",
+     "auc_source": 0.5458100807394917,
+     "auc_target": 0.5027231592904576,
+     "flip": -0.000124748146962361
+    },
+    {
+     "feature": "packet_count_asymmetry",
+     "auc_source": 0.5432675242894998,
+     "auc_target": 0.5036097087075153,
+     "flip": -0.0001561831591804376
+    },
+    {
+     "feature": "fwd_packet_ratio",
+     "auc_source": 0.5432675242894998,
+     "auc_target": 0.5036097087075153,
+     "flip": -0.0001561831591804376
+    },
+    {
+     "feature": "bwd_packet_ratio",
+     "auc_source": 0.4567324757105003,
+     "auc_target": 0.49639029129248446,
+     "flip": -0.00015618315918044701
+    },
+    {
+     "feature": "bwd_iat_min",
+     "auc_source": 0.4482370110502184,
+     "auc_target": 0.48306436217788695,
+     "flip": -0.000876639233443541
+    },
+    {
+     "feature": "iat_max_asymmetry",
+     "auc_source": 0.520961980862743,
+     "auc_target": 0.5640959820167041,
+     "flip": -0.0013435787484128727
+    },
+    {
+     "feature": "bwd_packets",
+     "auc_source": 0.3663199368651938,
+     "auc_target": 0.4880305431197452,
+     "flip": -0.0016000777514418023
+    },
+    {
+     "feature": "iat_mean_asymmetry",
+     "auc_source": 0.5569351080056864,
+     "auc_target": 0.5743790562518215,
+     "flip": -0.004234779601058478
+    },
+    {
+     "feature": "bwd_packet_rate",
+     "auc_source": 0.428829858754919,
+     "auc_target": 0.4315761820016366,
+     "flip": -0.0048697327914712365
+    },
+    {
+     "feature": "byte_rate",
+     "auc_source": 0.29677327172714313,
+     "auc_target": 0.41524436489730865,
+     "flip": -0.017224610424608065
+    },
+    {
+     "feature": "packet_size_min_proxy",
+     "auc_source": 0.3059886130517669,
+     "auc_target": 0.379351001298723,
+     "flip": -0.023407279571950323
+    },
+    {
+     "feature": "fwd_bytes",
+     "auc_source": 0.2881009078379482,
+     "auc_target": 0.3618473501640796,
+     "flip": -0.029274421080013373
+    },
+    {
+     "feature": "fwd_bytes_per_packet",
+     "auc_source": 0.29944386543951873,
+     "auc_target": 0.34185640223271446,
+     "flip": -0.03171666867369435
+    },
+    {
+     "feature": "fwd_mean_packet_size",
+     "auc_source": 0.29944386543951873,
+     "auc_target": 0.34185640223271446,
+     "flip": -0.03171666867369435
+    },
+    {
+     "feature": "is_udp",
+     "auc_source": 0.35396241663380384,
+     "auc_target": 0.2802761267491558,
+     "flip": -0.03208794345741368
+    },
+    {
+     "feature": "is_tcp",
+     "auc_source": 0.6547274057728669,
+     "auc_target": 0.720022129261665,
+     "flip": -0.03404345327327982
+    },
+    {
+     "feature": "fwd_byte_ratio",
+     "auc_source": 0.2761798771463789,
+     "auc_target": 0.25985572721523154,
+     "flip": -0.05374912063728037
+    }
+   ]
+  },
+  "cic17>unsw": {
+   "spearman_orientation": -0.2098145321119463,
+   "n_flipped": 28,
+   "n_flipped_strong": 17,
+   "n_strong": 25,
+   "ranked": [
+    {
+     "feature": "fwd_byte_ratio",
+     "auc_source": 0.25985572721523154,
+     "auc_target": 0.887570103143287,
+     "flip": 0.09307274057246236
+    },
+    {
+     "feature": "byte_count_asymmetry",
+     "auc_source": 0.26929752146303765,
+     "auc_target": 0.8875701013286315,
+     "flip": 0.08941338298333693
+    },
+    {
+     "feature": "packet_size_asymmetry",
+     "auc_source": 0.2736591891514736,
+     "auc_target": 0.8843109652014223,
+     "flip": 0.08698525548166974
+    },
+    {
+     "feature": "bwd_byte_ratio",
+     "auc_source": 0.714456862084833,
+     "auc_target": 0.1124298986713686,
+     "flip": 0.08311706776883908
+    },
+    {
+     "feature": "is_tcp",
+     "auc_source": 0.720022129261665,
+     "auc_target": 0.26841235128116364,
+     "flip": 0.050954407581820876
+    },
+    {
+     "feature": "is_udp",
+     "auc_source": 0.2802761267491558,
+     "auc_target": 0.6747245889808503,
+     "flip": 0.0383911634430342
+    },
+    {
+     "feature": "fwd_iat_std",
+     "auc_source": 0.6559971206318034,
+     "auc_target": 0.3048645540270977,
+     "flip": 0.030440567704975587
+    },
+    {
+     "feature": "bwd_bytes_per_packet",
+     "auc_source": 0.5603395198018217,
+     "auc_target": 0.10835102813164887,
+     "flip": 0.023631910893413495
+    },
+    {
+     "feature": "bwd_mean_packet_size",
+     "auc_source": 0.5603382603019293,
+     "auc_target": 0.10840233116984277,
+     "flip": 0.02362832207550275
+    },
+    {
+     "feature": "bwd_iat_std",
+     "auc_source": 0.5999549661901231,
+     "auc_target": 0.2708152221622708,
+     "flip": 0.022908156720061103
+    },
+    {
+     "feature": "fwd_iat_max",
+     "auc_source": 0.6016951486003248,
+     "auc_target": 0.2790502793691461,
+     "flip": 0.022469514672754938
+    },
+    {
+     "feature": "fwd_iat_mean",
+     "auc_source": 0.5975012796149765,
+     "auc_target": 0.2790502793691461,
+     "flip": 0.021542880492079818
+    },
+    {
+     "feature": "byte_rate",
+     "auc_source": 0.41524436489730865,
+     "auc_target": 0.7447769087524778,
+     "flip": 0.020746222359789786
+    },
+    {
+     "feature": "bwd_bytes",
+     "auc_source": 0.5428116255027932,
+     "auc_target": 0.12752885289836297,
+     "flip": 0.015946095260311068
+    },
+    {
+     "feature": "fwd_packet_rate",
+     "auc_source": 0.44216799524943395,
+     "auc_target": 0.7653412624786068,
+     "flip": 0.01534521715218398
+    },
+    {
+     "feature": "packet_rate",
+     "auc_source": 0.44427784655713604,
+     "auc_target": 0.7626952413456494,
+     "flip": 0.014637944546972455
+    },
+    {
+     "feature": "packet_size_max_proxy",
+     "auc_source": 0.5389762328401256,
+     "auc_target": 0.12642069711130477,
+     "flip": 0.014560713893641605
+    },
+    {
+     "feature": "fwd_packets",
+     "auc_source": 0.5463666948838182,
+     "auc_target": 0.21315403012671041,
+     "flip": 0.013300099563767718
+    },
+    {
+     "feature": "iat_std_asymmetry",
+     "auc_source": 0.5744121730220361,
+     "auc_target": 0.332372105680437,
+     "flip": 0.012473555875426897
+    },
+    {
+     "feature": "duration",
+     "auc_source": 0.5372349139773657,
+     "auc_target": 0.22915041007371406,
+     "flip": 0.010085061181710025
+    },
+    {
+     "feature": "total_packets",
+     "auc_source": 0.5236016350229403,
+     "auc_target": 0.14066239982683248,
+     "flip": 0.008480954889306358
+    },
+    {
+     "feature": "packet_size_std_proxy",
+     "auc_source": 0.5575524434158773,
+     "auc_target": 0.36214810351205406,
+     "flip": 0.007933713472393881
+    },
+    {
+     "feature": "bytes_per_packet",
+     "auc_source": 0.5212219771945952,
+     "auc_target": 0.13345647332758825,
+     "flip": 0.007778778363868411
+    },
+    {
+     "feature": "packet_size_mean",
+     "auc_source": 0.5212219771945952,
+     "auc_target": 0.13345647332758825,
+     "flip": 0.007778778363868411
+    },
+    {
+     "feature": "iat_min_asymmetry",
+     "auc_source": 0.4769769158739845,
+     "auc_target": 0.8093445133761972,
+     "flip": 0.007122064755381515
+    },
+    {
+     "feature": "total_bytes",
+     "auc_source": 0.5083685892814523,
+     "auc_target": 0.10699320747883201,
+     "flip": 0.0032889124314306115
+    },
+    {
+     "feature": "bwd_iat_max",
+     "auc_source": 0.5052668777069795,
+     "auc_target": 0.2195358888156687,
+     "flip": 0.0014771701748045837
+    },
+    {
+     "feature": "bwd_iat_mean",
+     "auc_source": 0.5036516823617423,
+     "auc_target": 0.2195358888156687,
+     "flip": 0.0010241658479135517
+    },
+    {
+     "feature": "is_icmp",
+     "auc_source": 0.5,
+     "auc_target": 0.49990273264063717,
+     "flip": 0.0
+    },
+    {
+     "feature": "packet_rate_asymmetry",
+     "auc_source": 0.5027231592904576,
+     "auc_target": 0.9019735592762579,
+     "flip": -0.0010946380324614636
+    },
+    {
+     "feature": "fwd_packet_ratio",
+     "auc_source": 0.5036097087075153,
+     "auc_target": 0.9004736315757698,
+     "flip": -0.0014455931550293357
+    },
+    {
+     "feature": "packet_count_asymmetry",
+     "auc_source": 0.5036097087075153,
+     "auc_target": 0.9004736315757698,
+     "flip": -0.0014455931550293357
+    },
+    {
+     "feature": "bwd_packet_ratio",
+     "auc_source": 0.49639029129248446,
+     "auc_target": 0.09952636842423035,
+     "flip": -0.0014455931550294242
+    },
+    {
+     "feature": "bwd_packets",
+     "auc_source": 0.4880305431197452,
+     "auc_target": 0.1320860762035475,
+     "flip": -0.0044037298465269895
+    },
+    {
+     "feature": "bwd_iat_min",
+     "auc_source": 0.48306436217788695,
+     "auc_target": 0.2195358888156687,
+     "flip": -0.00474983860911868
+    },
+    {
+     "feature": "fwd_iat_min",
+     "auc_source": 0.43218022294259945,
+     "auc_target": 0.2790502793691461,
+     "flip": -0.014984760794079446
+    },
+    {
+     "feature": "iat_max_asymmetry",
+     "auc_source": 0.5640959820167041,
+     "auc_target": 0.8093445133761972,
+     "flip": -0.01982774036632681
+    },
+    {
+     "feature": "iat_mean_asymmetry",
+     "auc_source": 0.5743790562518215,
+     "auc_target": 0.8093445133761972,
+     "flip": -0.023008752961600522
+    },
+    {
+     "feature": "bwd_packet_rate",
+     "auc_source": 0.4315761820016366,
+     "auc_target": 0.07524053424421501,
+     "flip": -0.0290636643779559
+    },
+    {
+     "feature": "fwd_mean_packet_size",
+     "auc_source": 0.34185640223271446,
+     "auc_target": 0.25452289863924193,
+     "flip": -0.038820631978674906
+    },
+    {
+     "feature": "fwd_bytes_per_packet",
+     "auc_source": 0.34185640223271446,
+     "auc_target": 0.2500849603645083,
+     "flip": -0.03952246350411043
+    },
+    {
+     "feature": "packet_size_min_proxy",
+     "auc_source": 0.379351001298723,
+     "auc_target": 0.11528231874191924,
+     "flip": -0.04641580302646448
+    },
+    {
+     "feature": "fwd_bytes",
+     "auc_source": 0.3618473501640796,
+     "auc_target": 0.13702143473835443,
+     "flip": -0.050146450624536903
+    }
+   ]
+  },
+  "cic17>cic18": {
+   "spearman_orientation": 0.12295608180663836,
+   "n_flipped": 25,
+   "n_flipped_strong": 11,
+   "n_strong": 21,
+   "ranked": [
+    {
+     "feature": "bwd_byte_ratio",
+     "auc_source": 0.714456862084833,
+     "auc_target": 0.35093820148304417,
+     "flip": 0.03196732556666797
+    },
+    {
+     "feature": "packet_size_asymmetry",
+     "auc_source": 0.2736591891514736,
+     "auc_target": 0.6180314884455886,
+     "flip": 0.02671534280043301
+    },
+    {
+     "feature": "byte_count_asymmetry",
+     "auc_source": 0.26929752146303765,
+     "auc_target": 0.6098617841636995,
+     "flip": 0.02534538590305828
+    },
+    {
+     "feature": "fwd_iat_std",
+     "auc_source": 0.6559971206318034,
+     "auc_target": 0.40740603436771694,
+     "flip": 0.014444392026516317
+    },
+    {
+     "feature": "iat_std_asymmetry",
+     "auc_source": 0.5744121730220361,
+     "auc_target": 0.3781363056617055,
+     "flip": 0.00906814230820569
+    },
+    {
+     "feature": "packet_size_std_proxy",
+     "auc_source": 0.5575524434158773,
+     "auc_target": 0.3458383001588418,
+     "flip": 0.008872382507003715
+    },
+    {
+     "feature": "bwd_bytes_per_packet",
+     "auc_source": 0.5603395198018217,
+     "auc_target": 0.35411240230679036,
+     "flip": 0.008802787589849625
+    },
+    {
+     "feature": "bwd_mean_packet_size",
+     "auc_source": 0.5603382603019293,
+     "auc_target": 0.35411240230679036,
+     "flip": 0.00880260384443603
+    },
+    {
+     "feature": "fwd_iat_min",
+     "auc_source": 0.43218022294259945,
+     "auc_target": 0.6131658474502919,
+     "flip": 0.0076748825445905975
+    },
+    {
+     "feature": "bwd_bytes",
+     "auc_source": 0.5428116255027932,
+     "auc_target": 0.3517744989339277,
+     "flip": 0.006345774641604555
+    },
+    {
+     "feature": "packet_size_max_proxy",
+     "auc_source": 0.5389762328401256,
+     "auc_target": 0.3445925023323682,
+     "flip": 0.006057198814194898
+    },
+    {
+     "feature": "fwd_packet_rate",
+     "auc_source": 0.44216799524943395,
+     "auc_target": 0.569887683792266,
+     "flip": 0.004041744861080382
+    },
+    {
+     "feature": "bytes_per_packet",
+     "auc_source": 0.5212219771945952,
+     "auc_target": 0.3281425192241434,
+     "flip": 0.003647155537745808
+    },
+    {
+     "feature": "packet_size_mean",
+     "auc_source": 0.5212219771945952,
+     "auc_target": 0.3281425192241434,
+     "flip": 0.003647155537745808
+    },
+    {
+     "feature": "bwd_iat_std",
+     "auc_source": 0.5999549661901231,
+     "auc_target": 0.4647576673205049,
+     "flip": 0.0035226461714400054
+    },
+    {
+     "feature": "packet_rate",
+     "auc_source": 0.44427784655713604,
+     "auc_target": 0.5547604825657044,
+     "flip": 0.003051372012131459
+    },
+    {
+     "feature": "iat_min_asymmetry",
+     "auc_source": 0.4769769158739845,
+     "auc_target": 0.6268466968234508,
+     "flip": 0.002920402172073492
+    },
+    {
+     "feature": "duration",
+     "auc_source": 0.5372349139773657,
+     "auc_target": 0.43419685241397943,
+     "flip": 0.0024501745398053734
+    },
+    {
+     "feature": "total_packets",
+     "auc_source": 0.5236016350229403,
+     "auc_target": 0.39964202304324764,
+     "flip": 0.0023686123437739247
+    },
+    {
+     "feature": "fwd_iat_max",
+     "auc_source": 0.6016951486003248,
+     "auc_target": 0.47872518377842443,
+     "flip": 0.002163545597097728
+    },
+    {
+     "feature": "fwd_iat_mean",
+     "auc_source": 0.5975012796149765,
+     "auc_target": 0.4813332798266567,
+     "flip": 0.0018200291031156678
+    },
+    {
+     "feature": "fwd_packets",
+     "auc_source": 0.5463666948838182,
+     "auc_target": 0.46280654922842435,
+     "flip": 0.0017245373836019598
+    },
+    {
+     "feature": "total_bytes",
+     "auc_source": 0.5083685892814523,
+     "auc_target": 0.3341818125221421,
+     "flip": 0.001387664306397057
+    },
+    {
+     "feature": "bwd_iat_max",
+     "auc_source": 0.5052668777069795,
+     "auc_target": 0.43712094836860765,
+     "flip": 0.0003311762752733954
+    },
+    {
+     "feature": "bwd_iat_mean",
+     "auc_source": 0.5036516823617423,
+     "auc_target": 0.43375525951365446,
+     "flip": 0.00024190475039218354
+    },
+    {
+     "feature": "is_icmp",
+     "auc_source": 0.5,
+     "auc_target": 0.5,
+     "flip": -0.0
+    },
+    {
+     "feature": "packet_rate_asymmetry",
+     "auc_source": 0.5027231592904576,
+     "auc_target": 0.5458100807394917,
+     "flip": -0.000124748146962361
+    },
+    {
+     "feature": "packet_count_asymmetry",
+     "auc_source": 0.5036097087075153,
+     "auc_target": 0.5432675242894998,
+     "flip": -0.0001561831591804376
+    },
+    {
+     "feature": "fwd_packet_ratio",
+     "auc_source": 0.5036097087075153,
+     "auc_target": 0.5432675242894998,
+     "flip": -0.0001561831591804376
+    },
+    {
+     "feature": "bwd_packet_ratio",
+     "auc_source": 0.49639029129248446,
+     "auc_target": 0.4567324757105003,
+     "flip": -0.00015618315918044701
+    },
+    {
+     "feature": "bwd_iat_min",
+     "auc_source": 0.48306436217788695,
+     "auc_target": 0.4482370110502184,
+     "flip": -0.000876639233443541
+    },
+    {
+     "feature": "iat_max_asymmetry",
+     "auc_source": 0.5640959820167041,
+     "auc_target": 0.520961980862743,
+     "flip": -0.0013435787484128727
+    },
+    {
+     "feature": "bwd_packets",
+     "auc_source": 0.4880305431197452,
+     "auc_target": 0.3663199368651938,
+     "flip": -0.0016000777514418023
+    },
+    {
+     "feature": "iat_mean_asymmetry",
+     "auc_source": 0.5743790562518215,
+     "auc_target": 0.5569351080056864,
+     "flip": -0.004234779601058478
+    },
+    {
+     "feature": "bwd_packet_rate",
+     "auc_source": 0.4315761820016366,
+     "auc_target": 0.428829858754919,
+     "flip": -0.0048697327914712365
+    },
+    {
+     "feature": "byte_rate",
+     "auc_source": 0.41524436489730865,
+     "auc_target": 0.29677327172714313,
+     "flip": -0.017224610424608065
+    },
+    {
+     "feature": "packet_size_min_proxy",
+     "auc_source": 0.379351001298723,
+     "auc_target": 0.3059886130517669,
+     "flip": -0.023407279571950323
+    },
+    {
+     "feature": "fwd_bytes",
+     "auc_source": 0.3618473501640796,
+     "auc_target": 0.2881009078379482,
+     "flip": -0.029274421080013373
+    },
+    {
+     "feature": "fwd_bytes_per_packet",
+     "auc_source": 0.34185640223271446,
+     "auc_target": 0.29944386543951873,
+     "flip": -0.03171666867369435
+    },
+    {
+     "feature": "fwd_mean_packet_size",
+     "auc_source": 0.34185640223271446,
+     "auc_target": 0.29944386543951873,
+     "flip": -0.03171666867369435
+    },
+    {
+     "feature": "is_udp",
+     "auc_source": 0.2802761267491558,
+     "auc_target": 0.35396241663380384,
+     "flip": -0.03208794345741368
+    },
+    {
+     "feature": "is_tcp",
+     "auc_source": 0.720022129261665,
+     "auc_target": 0.6547274057728669,
+     "flip": -0.03404345327327982
+    },
+    {
+     "feature": "fwd_byte_ratio",
+     "auc_source": 0.25985572721523154,
+     "auc_target": 0.2761798771463789,
+     "flip": -0.05374912063728037
+    }
+   ]
+  }
+ }
+}

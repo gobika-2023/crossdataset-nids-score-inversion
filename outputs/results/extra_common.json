@@ -1,0 +1,1910 @@
+[
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "source",
+  "model": "xgb",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 232514,
+  "attack_share_test": 0.38764996565544746,
+  "auc": 0.30333114871912376,
+  "family_auc": {
+   "DoS": 0.30333114871912376
+  }
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 232514,
+  "attack_share_test": 0.38764996565544746,
+  "auc": 0.5539688598928367,
+  "family_auc": {
+   "DoS": 0.5539688598928367
+  }
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "domain",
+  "model": "xgb",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 232514,
+  "attack_share_test": 0.38764996565544746,
+  "auc": 0.7797981029126372,
+  "family_auc": {
+   "DoS": 0.7797981029126372
+  }
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 232514,
+  "attack_share_test": 0.38764996565544746,
+  "auc": 0.6286527765813209,
+  "family_auc": {
+   "DoS": 0.6286527765813209
+  }
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "coral",
+  "model": "xgb",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 232514,
+  "attack_share_test": 0.38764996565544746,
+  "auc": 0.6737349089617917,
+  "family_auc": {
+   "DoS": 0.6737349089617917
+  }
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 232514,
+  "attack_share_test": 0.38764996565544746,
+  "auc": 0.6386602649700542,
+  "family_auc": {
+   "DoS": 0.6386602649700542
+  }
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "source",
+  "model": "xgb",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 232514,
+  "attack_share_test": 0.38764996565544746,
+  "auc": 0.2403682615269834,
+  "family_auc": {
+   "DoS": 0.2403682615269834
+  }
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 232514,
+  "attack_share_test": 0.38764996565544746,
+  "auc": 0.5803376944092999,
+  "family_auc": {
+   "DoS": 0.5803376944092999
+  }
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "domain",
+  "model": "xgb",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 232514,
+  "attack_share_test": 0.38764996565544746,
+  "auc": 0.7941905889060785,
+  "family_auc": {
+   "DoS": 0.7941905889060785
+  }
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 232514,
+  "attack_share_test": 0.38764996565544746,
+  "auc": 0.6643282893225401,
+  "family_auc": {
+   "DoS": 0.6643282893225401
+  }
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "coral",
+  "model": "xgb",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 232514,
+  "attack_share_test": 0.38764996565544746,
+  "auc": 0.6602208985373131,
+  "family_auc": {
+   "DoS": 0.6602208985373131
+  }
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 232514,
+  "attack_share_test": 0.38764996565544746,
+  "auc": 0.638223810037603,
+  "family_auc": {
+   "DoS": 0.638223810037603
+  }
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "source",
+  "model": "xgb",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 232514,
+  "attack_share_test": 0.38764996565544746,
+  "auc": 0.2810299431338643,
+  "family_auc": {
+   "DoS": 0.2810299431338643
+  }
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 232514,
+  "attack_share_test": 0.38764996565544746,
+  "auc": 0.5202083183001192,
+  "family_auc": {
+   "DoS": 0.5202083183001192
+  }
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "domain",
+  "model": "xgb",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 232514,
+  "attack_share_test": 0.38764996565544746,
+  "auc": 0.749254599285557,
+  "family_auc": {
+   "DoS": 0.749254599285557
+  }
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 232514,
+  "attack_share_test": 0.38764996565544746,
+  "auc": 0.6931457896211164,
+  "family_auc": {
+   "DoS": 0.6931457896211164
+  }
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "coral",
+  "model": "xgb",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 232514,
+  "attack_share_test": 0.38764996565544746,
+  "auc": 0.6660714213085537,
+  "family_auc": {
+   "DoS": 0.6660714213085537
+  }
+ },
+ {
+  "direction": "unsw>cic18",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 232514,
+  "attack_share_test": 0.38764996565544746,
+  "auc": 0.6315660274611499,
+  "family_auc": {
+   "DoS": 0.6315660274611499
+  }
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "source",
+  "model": "xgb",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 81032,
+  "attack_share_test": 0.19202805820181051,
+  "auc": 0.29755119749835107,
+  "family_auc": {
+   "DoS": 0.38574164736497724,
+   "Recon": 0.08638472152749167
+  }
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 81032,
+  "attack_share_test": 0.19202805820181051,
+  "auc": 0.3544207625048827,
+  "family_auc": {
+   "DoS": 0.4507060936239172,
+   "Recon": 0.12387160337435274
+  }
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "domain",
+  "model": "xgb",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 81032,
+  "attack_share_test": 0.19202805820181051,
+  "auc": 0.6740445594316626,
+  "family_auc": {
+   "DoS": 0.6947423451005045,
+   "Recon": 0.6244850156636081
+  }
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 81032,
+  "attack_share_test": 0.19202805820181051,
+  "auc": 0.5722076967555607,
+  "family_auc": {
+   "DoS": 0.7076248653540193,
+   "Recon": 0.24795981819122231
+  }
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "coral",
+  "model": "xgb",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 81032,
+  "attack_share_test": 0.19202805820181051,
+  "auc": 0.5739052430342854,
+  "family_auc": {
+   "DoS": 0.6220585507815515,
+   "Recon": 0.4586051814209417
+  }
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 81032,
+  "attack_share_test": 0.19202805820181051,
+  "auc": 0.6380200301387857,
+  "family_auc": {
+   "DoS": 0.7291627546250186,
+   "Recon": 0.4197845185924942
+  }
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "source",
+  "model": "xgb",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 81032,
+  "attack_share_test": 0.19202805820181051,
+  "auc": 0.3834238452899546,
+  "family_auc": {
+   "DoS": 0.4239092346583013,
+   "Recon": 0.28648413113551846
+  }
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 81032,
+  "attack_share_test": 0.19202805820181051,
+  "auc": 0.33515426644985646,
+  "family_auc": {
+   "DoS": 0.41343428740445287,
+   "Recon": 0.14771768812526143
+  }
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "domain",
+  "model": "xgb",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 81032,
+  "attack_share_test": 0.19202805820181051,
+  "auc": 0.7177142015360103,
+  "family_auc": {
+   "DoS": 0.7098338986717174,
+   "Recon": 0.7365830902643524
+  }
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 81032,
+  "attack_share_test": 0.19202805820181051,
+  "auc": 0.5610635129818873,
+  "family_auc": {
+   "DoS": 0.7007441253690684,
+   "Recon": 0.22660708687384137
+  }
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "coral",
+  "model": "xgb",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 81032,
+  "attack_share_test": 0.19202805820181051,
+  "auc": 0.5922513464749596,
+  "family_auc": {
+   "DoS": 0.6430353255080001,
+   "Recon": 0.47065230820717324
+  }
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 81032,
+  "attack_share_test": 0.19202805820181051,
+  "auc": 0.6035846579832874,
+  "family_auc": {
+   "DoS": 0.717163753063711,
+   "Recon": 0.331626670600705
+  }
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "source",
+  "model": "xgb",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 81032,
+  "attack_share_test": 0.19202805820181051,
+  "auc": 0.4131874396002526,
+  "family_auc": {
+   "DoS": 0.5418130731113091,
+   "Recon": 0.1052014639177797
+  }
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 81032,
+  "attack_share_test": 0.19202805820181051,
+  "auc": 0.42925304639101586,
+  "family_auc": {
+   "DoS": 0.5706118146217561,
+   "Recon": 0.09077838184388483
+  }
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "domain",
+  "model": "xgb",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 81032,
+  "attack_share_test": 0.19202805820181051,
+  "auc": 0.6691199962326098,
+  "family_auc": {
+   "DoS": 0.7312456732113489,
+   "Recon": 0.5203639767912255
+  }
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 81032,
+  "attack_share_test": 0.19202805820181051,
+  "auc": 0.5938575705968646,
+  "family_auc": {
+   "DoS": 0.748002361066936,
+   "Recon": 0.2247675813513353
+  }
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "coral",
+  "model": "xgb",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 81032,
+  "attack_share_test": 0.19202805820181051,
+  "auc": 0.517200347065495,
+  "family_auc": {
+   "DoS": 0.5442053855387432,
+   "Recon": 0.45253848383112577
+  }
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 81032,
+  "attack_share_test": 0.19202805820181051,
+  "auc": 0.6375902016617414,
+  "family_auc": {
+   "DoS": 0.7475428881617142,
+   "Recon": 0.37431542115158584
+  }
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "source",
+  "model": "xgb",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 2476,
+  "attack_share_test": 0.00738463006761291,
+  "auc": 0.4894598481494944,
+  "family_auc": {
+   "DoS": 0.4894598481494944
+  }
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 2476,
+  "attack_share_test": 0.00738463006761291,
+  "auc": 0.8016247249529561,
+  "family_auc": {
+   "DoS": 0.8016247249529561
+  }
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "domain",
+  "model": "xgb",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 2476,
+  "attack_share_test": 0.00738463006761291,
+  "auc": 0.5481387074671713,
+  "family_auc": {
+   "DoS": 0.5481387074671713
+  }
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 2476,
+  "attack_share_test": 0.00738463006761291,
+  "auc": 0.29017020436892454,
+  "family_auc": {
+   "DoS": 0.29017020436892454
+  }
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "coral",
+  "model": "xgb",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 2476,
+  "attack_share_test": 0.00738463006761291,
+  "auc": 0.5391926179862352,
+  "family_auc": {
+   "DoS": 0.5391926179862352
+  }
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 2476,
+  "attack_share_test": 0.00738463006761291,
+  "auc": 0.6929524659634099,
+  "family_auc": {
+   "DoS": 0.6929524659634099
+  }
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "source",
+  "model": "xgb",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 2476,
+  "attack_share_test": 0.00738463006761291,
+  "auc": 0.6383261061823511,
+  "family_auc": {
+   "DoS": 0.6383261061823511
+  }
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 2476,
+  "attack_share_test": 0.00738463006761291,
+  "auc": 0.7897563392820587,
+  "family_auc": {
+   "DoS": 0.7897563392820587
+  }
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "domain",
+  "model": "xgb",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 2476,
+  "attack_share_test": 0.00738463006761291,
+  "auc": 0.715295710111938,
+  "family_auc": {
+   "DoS": 0.715295710111938
+  }
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 2476,
+  "attack_share_test": 0.00738463006761291,
+  "auc": 0.32698886732520116,
+  "family_auc": {
+   "DoS": 0.32698886732520116
+  }
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "coral",
+  "model": "xgb",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 2476,
+  "attack_share_test": 0.00738463006761291,
+  "auc": 0.5948669075808682,
+  "family_auc": {
+   "DoS": 0.5948669075808682
+  }
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 2476,
+  "attack_share_test": 0.00738463006761291,
+  "auc": 0.6733760377435377,
+  "family_auc": {
+   "DoS": 0.6733760377435377
+  }
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "source",
+  "model": "xgb",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 2476,
+  "attack_share_test": 0.00738463006761291,
+  "auc": 0.33629136603055876,
+  "family_auc": {
+   "DoS": 0.33629136603055876
+  }
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 2476,
+  "attack_share_test": 0.00738463006761291,
+  "auc": 0.780315811927612,
+  "family_auc": {
+   "DoS": 0.780315811927612
+  }
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "domain",
+  "model": "xgb",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 2476,
+  "attack_share_test": 0.00738463006761291,
+  "auc": 0.7648469460479543,
+  "family_auc": {
+   "DoS": 0.7648469460479543
+  }
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 2476,
+  "attack_share_test": 0.00738463006761291,
+  "auc": 0.3002994830628833,
+  "family_auc": {
+   "DoS": 0.3002994830628833
+  }
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "coral",
+  "model": "xgb",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 2476,
+  "attack_share_test": 0.00738463006761291,
+  "auc": 0.711879113782837,
+  "family_auc": {
+   "DoS": 0.711879113782837
+  }
+ },
+ {
+  "direction": "cic18>unsw",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "families": [
+   "DoS"
+  ],
+  "n_attack_test": 2476,
+  "attack_share_test": 0.00738463006761291,
+  "auc": 0.7237675528500129,
+  "family_auc": {
+   "DoS": 0.7237675528500129
+  }
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "source",
+  "model": "xgb",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 59767,
+  "attack_share_test": 0.14915089277915725,
+  "auc": 0.7394275376668484,
+  "family_auc": {
+   "Bot": 0.7463857685042881,
+   "BruteForce": 0.6584616209803255,
+   "DoS": 0.7425625982559655,
+   "WebAttack": 0.6763796576925063
+  }
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 59767,
+  "attack_share_test": 0.14915089277915725,
+  "auc": 0.8183114917716534,
+  "family_auc": {
+   "Bot": 0.7327368054170529,
+   "BruteForce": 0.7367600308551451,
+   "DoS": 0.8222464049534449,
+   "WebAttack": 0.7005775838504168
+  }
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "domain",
+  "model": "xgb",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 59767,
+  "attack_share_test": 0.14915089277915725,
+  "auc": 0.6397128983329703,
+  "family_auc": {
+   "Bot": 0.7150513225868265,
+   "BruteForce": 0.6468373527634712,
+   "DoS": 0.6374842810569431,
+   "WebAttack": 0.9346227594422587
+  }
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 59767,
+  "attack_share_test": 0.14915089277915725,
+  "auc": 0.7825787826292039,
+  "family_auc": {
+   "Bot": 0.7220943760729887,
+   "BruteForce": 0.6706287432394382,
+   "DoS": 0.7875830449351473,
+   "WebAttack": 0.6392620638626334
+  }
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "coral",
+  "model": "xgb",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 59767,
+  "attack_share_test": 0.14915089277915725,
+  "auc": 0.5615949282858846,
+  "family_auc": {
+   "Bot": 0.6805555930327596,
+   "BruteForce": 0.605774419412931,
+   "DoS": 0.5575141595381118,
+   "WebAttack": 0.9173263939032762
+  }
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 59767,
+  "attack_share_test": 0.14915089277915725,
+  "auc": 0.7473383300918606,
+  "family_auc": {
+   "Bot": 0.6931547577147639,
+   "BruteForce": 0.7768913258033483,
+   "DoS": 0.7456182524407535,
+   "WebAttack": 0.9280181959792583
+  }
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "source",
+  "model": "xgb",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 59767,
+  "attack_share_test": 0.14915089277915725,
+  "auc": 0.7927519142145771,
+  "family_auc": {
+   "Bot": 0.6294587982136084,
+   "BruteForce": 0.7625361250102655,
+   "DoS": 0.7965257149152225,
+   "WebAttack": 0.44652737076186005
+  }
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 59767,
+  "attack_share_test": 0.14915089277915725,
+  "auc": 0.8174299528600294,
+  "family_auc": {
+   "Bot": 0.7126190944073583,
+   "BruteForce": 0.7411413500005866,
+   "DoS": 0.8211307006316632,
+   "WebAttack": 0.7278068930167081
+  }
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "domain",
+  "model": "xgb",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 59767,
+  "attack_share_test": 0.14915089277915725,
+  "auc": 0.6269412277359689,
+  "family_auc": {
+   "Bot": 0.6196104195752237,
+   "BruteForce": 0.6633908440583316,
+   "DoS": 0.6239680367900318,
+   "WebAttack": 0.9502233263459817
+  }
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 59767,
+  "attack_share_test": 0.14915089277915725,
+  "auc": 0.8050728776619842,
+  "family_auc": {
+   "Bot": 0.7127433704455421,
+   "BruteForce": 0.6675820220385513,
+   "DoS": 0.8112513100538847,
+   "WebAttack": 0.6406473659055023
+  }
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "coral",
+  "model": "xgb",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 59767,
+  "attack_share_test": 0.14915089277915725,
+  "auc": 0.547373744095352,
+  "family_auc": {
+   "Bot": 0.689756155386354,
+   "BruteForce": 0.5494793795534804,
+   "DoS": 0.5443393921452189,
+   "WebAttack": 0.9594830703691516
+  }
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 59767,
+  "attack_share_test": 0.14915089277915725,
+  "auc": 0.7512647776962202,
+  "family_auc": {
+   "Bot": 0.6700326051675524,
+   "BruteForce": 0.7679266875007333,
+   "DoS": 0.7500887034519065,
+   "WebAttack": 0.9410701065383551
+  }
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "source",
+  "model": "xgb",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 59767,
+  "attack_share_test": 0.14915089277915725,
+  "auc": 0.7985958333313075,
+  "family_auc": {
+   "Bot": 0.5879469596536715,
+   "BruteForce": 0.6838605366507502,
+   "DoS": 0.8046113135018104,
+   "WebAttack": 0.6318870675933694
+  }
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 59767,
+  "attack_share_test": 0.14915089277915725,
+  "auc": 0.8343842913091984,
+  "family_auc": {
+   "Bot": 0.6922502649475384,
+   "BruteForce": 0.7437920841301313,
+   "DoS": 0.8390019055500897,
+   "WebAttack": 0.7037060901928973
+  }
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "domain",
+  "model": "xgb",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 59767,
+  "attack_share_test": 0.14915089277915725,
+  "auc": 0.6091783378340778,
+  "family_auc": {
+   "Bot": 0.6014114860135074,
+   "BruteForce": 0.5879438066801975,
+   "DoS": 0.6090773747643883,
+   "WebAttack": 0.7739020085747503
+  }
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 59767,
+  "attack_share_test": 0.14915089277915725,
+  "auc": 0.7984223127048995,
+  "family_auc": {
+   "Bot": 0.6940211410537678,
+   "BruteForce": 0.679148080499079,
+   "DoS": 0.8037123340689406,
+   "WebAttack": 0.6925304388885575
+  }
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "coral",
+  "model": "xgb",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 59767,
+  "attack_share_test": 0.14915089277915725,
+  "auc": 0.6040645372280842,
+  "family_auc": {
+   "Bot": 0.693550678304805,
+   "BruteForce": 0.5635272482900618,
+   "DoS": 0.6033169483115669,
+   "WebAttack": 0.9198981464175056
+  }
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 59767,
+  "attack_share_test": 0.14915089277915725,
+  "auc": 0.7559126850196499,
+  "family_auc": {
+   "Bot": 0.6846137094219646,
+   "BruteForce": 0.7689429165151285,
+   "DoS": 0.7547923015014497,
+   "WebAttack": 0.9493014524094325
+  }
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "source",
+  "model": "xgb",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 4467,
+  "attack_share_test": 0.013244110269744605,
+  "auc": 0.3238029834175891,
+  "family_auc": {
+   "DoS": 0.3368328168314653,
+   "Recon": 0.3075991323212769
+  }
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 4467,
+  "attack_share_test": 0.013244110269744605,
+  "auc": 0.7955105376906759,
+  "family_auc": {
+   "DoS": 0.7666164407462975,
+   "Recon": 0.8314431263568138
+  }
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "domain",
+  "model": "xgb",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 4467,
+  "attack_share_test": 0.013244110269744605,
+  "auc": 0.3527069868998879,
+  "family_auc": {
+   "DoS": 0.29046782346710687,
+   "Recon": 0.43010737296697266
+  }
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 4467,
+  "attack_share_test": 0.013244110269744605,
+  "auc": 0.6276127285921549,
+  "family_auc": {
+   "DoS": 0.5910580352690761,
+   "Recon": 0.6730720056729902
+  }
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "coral",
+  "model": "xgb",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 4467,
+  "attack_share_test": 0.013244110269744605,
+  "auc": 0.7885342981001677,
+  "family_auc": {
+   "DoS": 0.8046019407513093,
+   "Recon": 0.7685526390322486
+  }
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 4467,
+  "attack_share_test": 0.013244110269744605,
+  "auc": 0.905825398992411,
+  "family_auc": {
+   "DoS": 0.87573663982064,
+   "Recon": 0.943243665044297
+  }
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "source",
+  "model": "xgb",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 4467,
+  "attack_share_test": 0.013244110269744605,
+  "auc": 0.2796319320869002,
+  "family_auc": {
+   "DoS": 0.33719065254710173,
+   "Recon": 0.2080521270344346
+  }
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 4467,
+  "attack_share_test": 0.013244110269744605,
+  "auc": 0.8834360607373075,
+  "family_auc": {
+   "DoS": 0.890417454553786,
+   "Recon": 0.874754026036353
+  }
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "domain",
+  "model": "xgb",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 4467,
+  "attack_share_test": 0.013244110269744605,
+  "auc": 0.39918459941273154,
+  "family_auc": {
+   "DoS": 0.318878225996837,
+   "Recon": 0.49905329884907235
+  }
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 4467,
+  "attack_share_test": 0.013244110269744605,
+  "auc": 0.7305546279602458,
+  "family_auc": {
+   "DoS": 0.765478600726553,
+   "Recon": 0.687123308739062
+  }
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "coral",
+  "model": "xgb",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 4467,
+  "attack_share_test": 0.013244110269744605,
+  "auc": 0.8100784833243093,
+  "family_auc": {
+   "DoS": 0.8466825159892615,
+   "Recon": 0.7645578480262574
+  }
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 4467,
+  "attack_share_test": 0.013244110269744605,
+  "auc": 0.9018398021280378,
+  "family_auc": {
+   "DoS": 0.8609729842344264,
+   "Recon": 0.9526616208646432
+  }
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "source",
+  "model": "xgb",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 4467,
+  "attack_share_test": 0.013244110269744605,
+  "auc": 0.33077751955331514,
+  "family_auc": {
+   "DoS": 0.3406402735737109,
+   "Recon": 0.3185122363014317
+  }
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 4467,
+  "attack_share_test": 0.013244110269744605,
+  "auc": 0.7607847556879761,
+  "family_auc": {
+   "DoS": 0.7412779218210974,
+   "Recon": 0.7850433798237826
+  }
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "domain",
+  "model": "xgb",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 4467,
+  "attack_share_test": 0.013244110269744605,
+  "auc": 0.5038042426624845,
+  "family_auc": {
+   "DoS": 0.35272263656739056,
+   "Recon": 0.6916887512970664
+  }
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 4467,
+  "attack_share_test": 0.013244110269744605,
+  "auc": 0.6098114798195545,
+  "family_auc": {
+   "DoS": 0.6715738150530052,
+   "Recon": 0.5330040754810194
+  }
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "coral",
+  "model": "xgb",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 4467,
+  "attack_share_test": 0.013244110269744605,
+  "auc": 0.7928037894089849,
+  "family_auc": {
+   "DoS": 0.8262422135483682,
+   "Recon": 0.7512198927896414
+  }
+ },
+ {
+  "direction": "cic17>unsw",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "families": [
+   "DoS",
+   "Recon"
+  ],
+  "n_attack_test": 4467,
+  "attack_share_test": 0.013244110269744605,
+  "auc": 0.897661184834829,
+  "family_auc": {
+   "DoS": 0.863520435424096,
+   "Recon": 0.9401184904807236
+  }
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "source",
+  "model": "xgb",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 333084,
+  "attack_share_test": 0.4755801900127646,
+  "auc": 0.7392195407088131,
+  "family_auc": {
+   "Bot": 0.7025161351595914,
+   "BruteForce": 0.6371282533905667,
+   "DoS": 0.7712069411634955,
+   "WebAttack": 0.749233204379002
+  }
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "source",
+  "model": "mlp",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 333084,
+  "attack_share_test": 0.4755801900127646,
+  "auc": 0.7475093640360724,
+  "family_auc": {
+   "Bot": 0.6621433388570261,
+   "BruteForce": 0.7224076917405835,
+   "DoS": 0.7695531859457067,
+   "WebAttack": 0.6683769822706358
+  }
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "domain",
+  "model": "xgb",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 333084,
+  "attack_share_test": 0.4755801900127646,
+  "auc": 0.6585165241990293,
+  "family_auc": {
+   "Bot": 0.8186275326380584,
+   "BruteForce": 0.15697513267589552,
+   "DoS": 0.7526672408739441,
+   "WebAttack": 0.6914641771417072
+  }
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "domain",
+  "model": "mlp",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 333084,
+  "attack_share_test": 0.4755801900127646,
+  "auc": 0.7494323962728924,
+  "family_auc": {
+   "Bot": 0.6745356480974687,
+   "BruteForce": 0.6246359462124756,
+   "DoS": 0.7941835199772032,
+   "WebAttack": 0.6122739467507907
+  }
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "coral",
+  "model": "xgb",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 333084,
+  "attack_share_test": 0.4755801900127646,
+  "auc": 0.5849411772854254,
+  "family_auc": {
+   "Bot": 0.6300598682209823,
+   "BruteForce": 0.5058259232831339,
+   "DoS": 0.5960336566274353,
+   "WebAttack": 0.7256107814426853
+  }
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 13,
+  "variant": "coral",
+  "model": "mlp",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 333084,
+  "attack_share_test": 0.4755801900127646,
+  "auc": 0.7300103299247744,
+  "family_auc": {
+   "Bot": 0.6114968308122504,
+   "BruteForce": 0.63713796323788,
+   "DoS": 0.774954003320662,
+   "WebAttack": 0.5918921749110428
+  }
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "source",
+  "model": "xgb",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 333084,
+  "attack_share_test": 0.4755801900127646,
+  "auc": 0.7460714214902517,
+  "family_auc": {
+   "Bot": 0.7377003449393851,
+   "BruteForce": 0.6313071358033857,
+   "DoS": 0.7759529745444207,
+   "WebAttack": 0.7407631438506224
+  }
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "source",
+  "model": "mlp",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 333084,
+  "attack_share_test": 0.4755801900127646,
+  "auc": 0.7500139368807208,
+  "family_auc": {
+   "Bot": 0.6607498764484394,
+   "BruteForce": 0.7009544292090928,
+   "DoS": 0.7787431711297769,
+   "WebAttack": 0.5894007840834599
+  }
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "domain",
+  "model": "xgb",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 333084,
+  "attack_share_test": 0.4755801900127646,
+  "auc": 0.6922115672196902,
+  "family_auc": {
+   "Bot": 0.7758341661972395,
+   "BruteForce": 0.28881591123156114,
+   "DoS": 0.7762960919096497,
+   "WebAttack": 0.717504032083792
+  }
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "domain",
+  "model": "mlp",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 333084,
+  "attack_share_test": 0.4755801900127646,
+  "auc": 0.77030851658107,
+  "family_auc": {
+   "Bot": 0.7291471768439326,
+   "BruteForce": 0.6704035186923709,
+   "DoS": 0.8026920760066673,
+   "WebAttack": 0.600176971875085
+  }
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "coral",
+  "model": "xgb",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 333084,
+  "attack_share_test": 0.4755801900127646,
+  "auc": 0.6627941092814988,
+  "family_auc": {
+   "Bot": 0.6966002650169457,
+   "BruteForce": 0.4591316075820019,
+   "DoS": 0.7067847586652702,
+   "WebAttack": 0.7048985891181432
+  }
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 17,
+  "variant": "coral",
+  "model": "mlp",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 333084,
+  "attack_share_test": 0.4755801900127646,
+  "auc": 0.7568604791022253,
+  "family_auc": {
+   "Bot": 0.662107303523016,
+   "BruteForce": 0.6161049854699292,
+   "DoS": 0.8092509781982365,
+   "WebAttack": 0.5789283234394726
+  }
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "source",
+  "model": "xgb",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 333084,
+  "attack_share_test": 0.4755801900127646,
+  "auc": 0.7623413284099506,
+  "family_auc": {
+   "Bot": 0.6809623748320751,
+   "BruteForce": 0.6050883325145595,
+   "DoS": 0.8162060813960208,
+   "WebAttack": 0.7841990485215184
+  }
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "source",
+  "model": "mlp",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 333084,
+  "attack_share_test": 0.4755801900127646,
+  "auc": 0.7285355692770599,
+  "family_auc": {
+   "Bot": 0.6562366022139485,
+   "BruteForce": 0.7099944856907613,
+   "DoS": 0.7464977972231583,
+   "WebAttack": 0.7205997261743403
+  }
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "domain",
+  "model": "xgb",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 333084,
+  "attack_share_test": 0.4755801900127646,
+  "auc": 0.6473063264292369,
+  "family_auc": {
+   "Bot": 0.7945104119402229,
+   "BruteForce": 0.18474330155220772,
+   "DoS": 0.7342053023500283,
+   "WebAttack": 0.7108735842012
+  }
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "domain",
+  "model": "mlp",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 333084,
+  "attack_share_test": 0.4755801900127646,
+  "auc": 0.7828600927856529,
+  "family_auc": {
+   "Bot": 0.7292271068125018,
+   "BruteForce": 0.6849295260060448,
+   "DoS": 0.8170674570311046,
+   "WebAttack": 0.6078142364591763
+  }
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "coral",
+  "model": "xgb",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 333084,
+  "attack_share_test": 0.4755801900127646,
+  "auc": 0.4852424687013922,
+  "family_auc": {
+   "Bot": 0.5266092624285913,
+   "BruteForce": 0.425802907890773,
+   "DoS": 0.4920453523412023,
+   "WebAttack": 0.8325993807983516
+  }
+ },
+ {
+  "direction": "cic17>cic18",
+  "seed": 42,
+  "variant": "coral",
+  "model": "mlp",
+  "families": [
+   "Bot",
+   "BruteForce",
+   "DoS",
+   "WebAttack"
+  ],
+  "n_attack_test": 333084,
+  "attack_share_test": 0.4755801900127646,
+  "auc": 0.7350714721894507,
+  "family_auc": {
+   "Bot": 0.6409884013672725,
+   "BruteForce": 0.6298389196957543,
+   "DoS": 0.7784929848918085,
+   "WebAttack": 0.6811934968024161
+  }
+ }
+]
