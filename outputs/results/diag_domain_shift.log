@@ -1,0 +1,6 @@
+mode: per-domain standardisation | features used: 43
+dataset-ID classifier AUC (0.5 = indistinguishable, 1.0 = trivially different)
+pair           benign only   attack only   top features (benign / attack)
+unsw~cic18           1.000         1.000   is_icmp, bwd_iat_max, bwd_packets, fwd_iat_std  /  is_icmp, duration, bwd_packets, fwd_packets
+unsw~cic17           1.000         1.000   is_icmp, bwd_packets, fwd_packets, bwd_iat_min  /  is_icmp, duration, bwd_packets, fwd_packets
+cic18~cic17          1.000         1.000   bwd_iat_min, bwd_packet_rate, fwd_iat_std, is_tcp  /  is_tcp, duration, bwd_packets, fwd_packets

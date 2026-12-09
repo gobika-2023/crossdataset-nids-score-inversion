@@ -46,6 +46,7 @@ ap.add_argument("--variants", nargs="+", default=None)
 ap.add_argument("--models", nargs="+", default=["xgb", "mlp"])
 ap.add_argument("--data-root", default="data/processed")
 ap.add_argument("--drop-ks", type=int, nargs="+", default=[5, 10], help="features mode: number of most-flipped / random features removed")
+ap.add_argument("--chrono", action="store_true", help="capture mode: order CIC-IDS-2017 files by weekday (Mon..Fri) and run only forward in time: fit alignment on the early days, test on the later days")
 ap.add_argument("--smoke", action="store_true", help="tiny run: 1 seed, 5000 rows, 1 epoch")
 ap.add_argument("--results", default="outputs/results/norm_alternatives_v2.json", help="input for the margin mode")
 a = ap.parse_args()
@@ -317,7 +318,7 @@ if a.mode == "common":
 
 # ---------------------------------------------------------------- capture-level (file-disjoint) alignment
 if a.mode == "capture":
-    out = "outputs/results/extra_capture.json" if not a.smoke else "outputs/results/extra_capture_smoke.json"; res = load(out)
+    out = ("outputs/results/extra_capture_chrono.json" if a.chrono else "outputs/results/extra_capture.json") if not a.smoke else "outputs/results/extra_capture_smoke.json"; res = load(out)
     done = {(r["direction"], r["seed"], r["order"], r["variant"], r["model"]) for r in res}
     for n, f in NAME.items():
         sf = {}
@@ -327,7 +328,13 @@ if a.mode == "capture":
         print(n, "source_file available:", sf["train"] is not None, ("files: " + str(sorted(set(sf["train"])))[:300]) if sf["train"] is not None else "", flush=True)
     def file_halves(T, min_attacks=100):
         """sorted capture files -> list of (name, (filesA, filesB)) with both halves containing >= min_attacks test attacks and >= min_attacks benign test flows"""
-        files = sorted(set(T["sf_te"]) & set(T["sf_tr"])); out_ = []
+        files = sorted(set(T["sf_te"]) & set(T["sf_tr"]))
+        if a.chrono:
+            DAYS = ["monday", "tuesday", "wednesday", "thursday", "friday"]
+            def key(f): fl = f.lower(); return (next((i for i, d in enumerate(DAYS) if fl.startswith(d)), 9), 1 if "afternoon" in fl else 0, fl)
+            files = sorted(files, key=key)
+            if any(not any(f.lower().startswith(d) for d in DAYS) for f in files): return None
+        out_ = []
         for cut in range(1, len(files)):
             A, B = files[:cut], files[cut:]
             ok = True
@@ -344,7 +351,7 @@ if a.mode == "capture":
         hv = file_halves(T)
         if hv is None: print(f"{direction}: no capture split with enough benign and attack test flows in both halves, skipped", flush=True); continue
         A, B = hv; print(f"{direction}: half A = {A}  half B = {B}", flush=True)
-        for order, (fit_f, eval_f) in {"A_then_B": (A, B), "B_then_A": (B, A)}.items():
+        for order, (fit_f, eval_f) in ({"A_then_B": (A, B)} if a.chrono else {"A_then_B": (A, B), "B_then_A": (B, A)}).items():
             mte = np.isin(T["sf_te"], eval_f); Xte, yte = np.asarray(T["Xte"])[mte], T["yte"][mte]
             mtr = np.isin(T["sf_tr"], fit_f)
             for seed in a.seeds:

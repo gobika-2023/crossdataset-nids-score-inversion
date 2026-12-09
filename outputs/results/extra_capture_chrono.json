@@ -1,0 +1,2302 @@
+[
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "order": "A_then_B",
+  "variant": "source",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.30635338236915427
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "order": "A_then_B",
+  "variant": "source",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.29152797134934405
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "order": "A_then_B",
+  "variant": "domain_pooled",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.7199505955100743
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "order": "A_then_B",
+  "variant": "domain_pooled",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.4328670748861907
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "order": "A_then_B",
+  "variant": "domain_capture",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.8018993314902585
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "order": "A_then_B",
+  "variant": "domain_capture",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.4318123236962217
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "order": "A_then_B",
+  "variant": "coral_pooled",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.4717005611046504
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "order": "A_then_B",
+  "variant": "coral_pooled",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.4818351661141052
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "order": "A_then_B",
+  "variant": "coral_capture",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.520879342740949
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 13,
+  "order": "A_then_B",
+  "variant": "coral_capture",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.3918209806715112
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "order": "A_then_B",
+  "variant": "source",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.2678138737785843
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "order": "A_then_B",
+  "variant": "source",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.2761269916376058
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "order": "A_then_B",
+  "variant": "domain_pooled",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.6537142231524364
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "order": "A_then_B",
+  "variant": "domain_pooled",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.4369591036224764
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "order": "A_then_B",
+  "variant": "domain_capture",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.6740364892254237
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "order": "A_then_B",
+  "variant": "domain_capture",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.43591404137379375
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "order": "A_then_B",
+  "variant": "coral_pooled",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.5143969345520094
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "order": "A_then_B",
+  "variant": "coral_pooled",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.4516173252749557
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "order": "A_then_B",
+  "variant": "coral_capture",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.5800092125395782
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 17,
+  "order": "A_then_B",
+  "variant": "coral_capture",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.36810003897138527
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 23,
+  "order": "A_then_B",
+  "variant": "source",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.24782360348324234
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 23,
+  "order": "A_then_B",
+  "variant": "source",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.27234040935513737
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 23,
+  "order": "A_then_B",
+  "variant": "domain_pooled",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.6810289326806096
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 23,
+  "order": "A_then_B",
+  "variant": "domain_pooled",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.4800341828975039
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 23,
+  "order": "A_then_B",
+  "variant": "domain_capture",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.6853813745147032
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 23,
+  "order": "A_then_B",
+  "variant": "domain_capture",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.4765009282491407
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 23,
+  "order": "A_then_B",
+  "variant": "coral_pooled",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.4561873919276212
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 23,
+  "order": "A_then_B",
+  "variant": "coral_pooled",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.45963054851157886
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 23,
+  "order": "A_then_B",
+  "variant": "coral_capture",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.568346617270987
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 23,
+  "order": "A_then_B",
+  "variant": "coral_capture",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.39143956756087855
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 31,
+  "order": "A_then_B",
+  "variant": "source",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.2799263538378166
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 31,
+  "order": "A_then_B",
+  "variant": "source",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.2862221905614055
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 31,
+  "order": "A_then_B",
+  "variant": "domain_pooled",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.6823348367731809
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 31,
+  "order": "A_then_B",
+  "variant": "domain_pooled",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.4528126429137502
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 31,
+  "order": "A_then_B",
+  "variant": "domain_capture",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.8071510797334038
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 31,
+  "order": "A_then_B",
+  "variant": "domain_capture",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.4498368704944715
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 31,
+  "order": "A_then_B",
+  "variant": "coral_pooled",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.5049396245214026
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 31,
+  "order": "A_then_B",
+  "variant": "coral_pooled",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.45473588735220255
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 31,
+  "order": "A_then_B",
+  "variant": "coral_capture",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.5892781763138581
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 31,
+  "order": "A_then_B",
+  "variant": "coral_capture",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.35848018438120344
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "order": "A_then_B",
+  "variant": "source",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.29070002982203874
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "order": "A_then_B",
+  "variant": "source",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.30625509088108016
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "order": "A_then_B",
+  "variant": "domain_pooled",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.6842829627114506
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "order": "A_then_B",
+  "variant": "domain_pooled",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.5235255507294169
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "order": "A_then_B",
+  "variant": "domain_capture",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.7239704593957381
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "order": "A_then_B",
+  "variant": "domain_capture",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.5196495673364342
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "order": "A_then_B",
+  "variant": "coral_pooled",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.5042984485456499
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "order": "A_then_B",
+  "variant": "coral_pooled",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.550077381870169
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "order": "A_then_B",
+  "variant": "coral_capture",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.5975816318416021
+ },
+ {
+  "direction": "unsw>cic17",
+  "seed": 42,
+  "order": "A_then_B",
+  "variant": "coral_capture",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.4791955437954142
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "order": "A_then_B",
+  "variant": "source",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.34541161628197997
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "order": "A_then_B",
+  "variant": "source",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.29994391528782316
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "order": "A_then_B",
+  "variant": "domain_pooled",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.7387207772344643
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "order": "A_then_B",
+  "variant": "domain_pooled",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.5966867194212144
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "order": "A_then_B",
+  "variant": "domain_capture",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.7758083610222505
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "order": "A_then_B",
+  "variant": "domain_capture",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.6278406691896651
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "order": "A_then_B",
+  "variant": "coral_pooled",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.4517477843993878
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "order": "A_then_B",
+  "variant": "coral_pooled",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.7226074728825252
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "order": "A_then_B",
+  "variant": "coral_capture",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.7905657551912108
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 13,
+  "order": "A_then_B",
+  "variant": "coral_capture",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.7574756153468084
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "order": "A_then_B",
+  "variant": "source",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.4347310504921974
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "order": "A_then_B",
+  "variant": "source",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.2898779119346571
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "order": "A_then_B",
+  "variant": "domain_pooled",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.7305901568748081
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "order": "A_then_B",
+  "variant": "domain_pooled",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.5213359818192439
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "order": "A_then_B",
+  "variant": "domain_capture",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.7862186828704568
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "order": "A_then_B",
+  "variant": "domain_capture",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.5457338751149372
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "order": "A_then_B",
+  "variant": "coral_pooled",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.42497678137104294
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "order": "A_then_B",
+  "variant": "coral_pooled",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.7074975104132535
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "order": "A_then_B",
+  "variant": "coral_capture",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.7637111808398023
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 17,
+  "order": "A_then_B",
+  "variant": "coral_capture",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.7325741733916429
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 23,
+  "order": "A_then_B",
+  "variant": "source",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.3961652009789566
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 23,
+  "order": "A_then_B",
+  "variant": "source",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.3206210876533715
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 23,
+  "order": "A_then_B",
+  "variant": "domain_pooled",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.7465475408029021
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 23,
+  "order": "A_then_B",
+  "variant": "domain_pooled",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.51746414045415
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 23,
+  "order": "A_then_B",
+  "variant": "domain_capture",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.7639208665666698
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 23,
+  "order": "A_then_B",
+  "variant": "domain_capture",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.5095692203103611
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 23,
+  "order": "A_then_B",
+  "variant": "coral_pooled",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.3673451549155878
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 23,
+  "order": "A_then_B",
+  "variant": "coral_pooled",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.7846301252455791
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 23,
+  "order": "A_then_B",
+  "variant": "coral_capture",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.5774291031101451
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 23,
+  "order": "A_then_B",
+  "variant": "coral_capture",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.7820943146305293
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 31,
+  "order": "A_then_B",
+  "variant": "source",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.46824254682672656
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 31,
+  "order": "A_then_B",
+  "variant": "source",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.32164704857036397
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 31,
+  "order": "A_then_B",
+  "variant": "domain_pooled",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.7907291380099706
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 31,
+  "order": "A_then_B",
+  "variant": "domain_pooled",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.3758504283898052
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 31,
+  "order": "A_then_B",
+  "variant": "domain_capture",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.846474604894345
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 31,
+  "order": "A_then_B",
+  "variant": "domain_capture",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.41123328711067675
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 31,
+  "order": "A_then_B",
+  "variant": "coral_pooled",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.5246623814133481
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 31,
+  "order": "A_then_B",
+  "variant": "coral_pooled",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.7517667609889778
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 31,
+  "order": "A_then_B",
+  "variant": "coral_capture",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.7876544518850876
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 31,
+  "order": "A_then_B",
+  "variant": "coral_capture",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.7961692813383698
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "order": "A_then_B",
+  "variant": "source",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.468526947398317
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "order": "A_then_B",
+  "variant": "source",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.38145192532620176
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "order": "A_then_B",
+  "variant": "domain_pooled",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.6735525224585909
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "order": "A_then_B",
+  "variant": "domain_pooled",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.6632067221531612
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "order": "A_then_B",
+  "variant": "domain_capture",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.7485914842010115
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "order": "A_then_B",
+  "variant": "domain_capture",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.7028359140250214
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "order": "A_then_B",
+  "variant": "coral_pooled",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.45939095857988554
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "order": "A_then_B",
+  "variant": "coral_pooled",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.819821219685244
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "order": "A_then_B",
+  "variant": "coral_capture",
+  "model": "xgb",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.8025338395950193
+ },
+ {
+  "direction": "cic18>cic17",
+  "seed": 42,
+  "order": "A_then_B",
+  "variant": "coral_capture",
+  "model": "mlp",
+  "fit_files": [
+   "Monday-WorkingHours.pcap_ISCX.csv",
+   "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "eval_files": [
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  ],
+  "n_eval": 174046,
+  "attack_share_eval": 0.2508991875711019,
+  "n_fit_rows": 150000,
+  "auc": 0.7929409749306908
+ }
+]

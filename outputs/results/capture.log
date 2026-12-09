@@ -1,0 +1,83 @@
+nohup: ignoring input
+unsw source_file available: False 
+cic18 source_file available: True files: [np.str_('0')]
+cic17 source_file available: True files: [np.str_('Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv'), np.str_('Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv'), np.str_('Friday-WorkingHours-Morning.pcap_ISCX.csv'), np.str_('Monday-WorkingHours.pcap_ISCX.csv'), np.str_('Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv'), n
+unsw>cic18: no capture split with enough benign and attack test flows in both halves, skipped
+unsw>cic17: half A = [np.str_('Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv'), np.str_('Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv'), np.str_('Friday-WorkingHours-Morning.pcap_ISCX.csv'), np.str_('Monday-WorkingHours.pcap_ISCX.csv'), np.str_('Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv')]  half B = [np.str_('Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv'), np.str_('Tuesday-WorkingHours.pcap_ISCX.csv'), np.str_('Wednesday-workingHours.pcap_ISCX.csv')]
+/home/score/anaconda3/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+unsw>cic17 A_then_B seed 13 done in 34s
+/home/score/anaconda3/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+unsw>cic17 A_then_B seed 17 done in 28s
+/home/score/anaconda3/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+unsw>cic17 A_then_B seed 23 done in 30s
+/home/score/anaconda3/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+unsw>cic17 A_then_B seed 31 done in 28s
+/home/score/anaconda3/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+unsw>cic17 A_then_B seed 42 done in 27s
+/home/score/anaconda3/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+unsw>cic17 B_then_A seed 13 done in 28s
+/home/score/anaconda3/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+unsw>cic17 B_then_A seed 17 done in 28s
+/home/score/anaconda3/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+unsw>cic17 B_then_A seed 23 done in 28s
+/home/score/anaconda3/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+unsw>cic17 B_then_A seed 31 done in 28s
+/home/score/anaconda3/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+unsw>cic17 B_then_A seed 42 done in 28s
+cic18>unsw: target has no source_file arrays, skipped
+cic18>cic17: half A = [np.str_('Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv'), np.str_('Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv'), np.str_('Friday-WorkingHours-Morning.pcap_ISCX.csv'), np.str_('Monday-WorkingHours.pcap_ISCX.csv'), np.str_('Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv')]  half B = [np.str_('Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv'), np.str_('Tuesday-WorkingHours.pcap_ISCX.csv'), np.str_('Wednesday-workingHours.pcap_ISCX.csv')]
+/home/score/anaconda3/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+cic18>cic17 A_then_B seed 13 done in 27s
+/home/score/anaconda3/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+cic18>cic17 A_then_B seed 17 done in 27s
+/home/score/anaconda3/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+cic18>cic17 A_then_B seed 23 done in 27s
+/home/score/anaconda3/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+cic18>cic17 A_then_B seed 31 done in 27s
+/home/score/anaconda3/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+cic18>cic17 A_then_B seed 42 done in 27s
+/home/score/anaconda3/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+cic18>cic17 B_then_A seed 13 done in 27s
+/home/score/anaconda3/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+cic18>cic17 B_then_A seed 17 done in 27s
+/home/score/anaconda3/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+cic18>cic17 B_then_A seed 23 done in 27s
+/home/score/anaconda3/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+cic18>cic17 B_then_A seed 31 done in 27s
+/home/score/anaconda3/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+cic18>cic17 B_then_A seed 42 done in 28s
+cic17>unsw: target has no source_file arrays, skipped
+cic17>cic18: no capture split with enough benign and attack test flows in both halves, skipped
+
+Mean AUC over seeds and both orders, per direction; inverted = mean AUC < 0.5
+  mlp  coral_capture  mean AUC 0.621  (0 of 2 below 0.5)   cic18>cic17=0.67  unsw>cic17=0.57
+  mlp  coral_pooled   mean AUC 0.662  (0 of 2 below 0.5)   cic18>cic17=0.70  unsw>cic17=0.62
+  mlp  domain_capture mean AUC 0.587  (0 of 2 below 0.5)   cic18>cic17=0.58  unsw>cic17=0.59
+  mlp  domain_pooled  mean AUC 0.604  (0 of 2 below 0.5)   cic18>cic17=0.60  unsw>cic17=0.61
+  mlp  source         mean AUC 0.427  (2 of 2 below 0.5)   cic18>cic17=0.44  unsw>cic17=0.41
+  xgb  coral_capture  mean AUC 0.651  (0 of 2 below 0.5)   cic18>cic17=0.64  unsw>cic17=0.66
+  xgb  coral_pooled   mean AUC 0.568  (0 of 2 below 0.5)   cic18>cic17=0.53  unsw>cic17=0.61
+  xgb  domain_capture mean AUC 0.744  (0 of 2 below 0.5)   cic18>cic17=0.72  unsw>cic17=0.77
+  xgb  domain_pooled  mean AUC 0.702  (0 of 2 below 0.5)   cic18>cic17=0.64  unsw>cic17=0.76
+  xgb  source         mean AUC 0.408  (2 of 2 below 0.5)   cic18>cic17=0.47  unsw>cic17=0.35
+ALL DONE -> outputs/results/extra_capture.json

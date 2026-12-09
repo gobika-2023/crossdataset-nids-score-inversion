@@ -1,0 +1,18 @@
+/home/score/anaconda3/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+/home/score/anaconda3/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+/home/score/anaconda3/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+/home/score/anaconda3/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+/home/score/anaconda3/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+/home/score/anaconda3/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+mode: common standardisation | features used: 43
+dataset-ID classifier AUC (0.5 = indistinguishable, 1.0 = trivially different)
+pair           benign only   attack only   top features (benign / attack)
+unsw~cic18           1.000         1.000   fwd_mean_packet_size, is_tcp, fwd_bytes, is_udp  /  is_tcp, fwd_bytes, bwd_iat_std, fwd_iat_std
+unsw~cic17           1.000         1.000   fwd_mean_packet_size, byte_rate, fwd_iat_max, fwd_packets  /  fwd_byte_ratio, bytes_per_packet, is_tcp, bwd_iat_min
+cic18~cic17          1.000         1.000   bwd_iat_min, is_tcp, byte_rate, fwd_iat_min  /  is_udp, duration, bwd_packets, fwd_packets
